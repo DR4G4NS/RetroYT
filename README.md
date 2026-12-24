@@ -10,7 +10,7 @@ Desarrollado por [DR4G4NS](https://github.com/DR4G4NS), a partir de
 [Retro Music Player](https://github.com/RetroMusicPlayer/RetroMusicPlayer) y
 Phonograph. Código abierto bajo **GPL-3.0-or-later**.
 
-[Novedades](docs/CHANGELOG_7.2.md) ·
+[Versiones](https://github.com/DR4G4NS/RetroYT/releases) · [Guía para contribuir](AGENTS.md) ·
 [Reportar un problema](https://github.com/DR4G4NS/RetroYT/issues)
 
 ## Qué puedes hacer
@@ -34,10 +34,7 @@ Phonograph. Código abierto bajo **GPL-3.0-or-later**.
 
 ## Instalación
 
-Android **7.0 o posterior** (API 24). Obtén un APK de
-[GitHub Releases](https://github.com/DR4G4NS/RetroYT/releases) cuando esté
-publicado e instálalo en tu dispositivo. Para actualizar conservando los datos,
-usa el mismo identificador de aplicación y la misma firma.
+Android **7.0 o posterior** (API 24). Descarga el APK de la [edición de prueba 7.3.0](https://github.com/DR4G4NS/RetroYT/releases/tag/retroyt-7.3.0). En esa misma página se incluyen el código correspondiente y las sumas SHA-256. Para actualizar conservando los datos, usa el mismo identificador de aplicación y la misma firma.
 
 | Variante | Uso |
 | --- | --- |
@@ -105,3 +102,9 @@ Las licencias también están disponibles en **Acerca de → Licencias de códig
 Las licencias del software no cubren música, portadas, letras ni marcas de
 terceros. Los iconos de la aplicación conservan el arte heredado de Retro Music
 Player; los fondos geométricos y las vistas esquemáticas propios están bajo GPL.
+
+## Entregas y firma
+
+La [comprobación de Android](.github/workflows/android.yml) ejecuta las pruebas y lint, compila un candidato y empaqueta el código correspondiente. El APK que genera esta comprobación necesita la firma de distribución antes de publicarse. La edición pública 7.3.0 se firmó fuera de GitHub.
+
+El [flujo de distribución](.github/workflows/release.yml) se activa con etiquetas que empiezan por `v`. Requiere configurar previamente `SIGNING_KEYSTORE_GITHUB` y `SIGNING_PROPERTIES_GITHUB` para la misma identidad de firma. Si se utiliza firma local, publica el paquete verificado con una etiqueta `retroyt-<versión>` e incluye los fuentes correspondientes y sus sumas. Mantén el almacén y las credenciales fuera del repositorio.
