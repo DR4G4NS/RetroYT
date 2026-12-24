@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="proposal_playlist_already_contains">Estas canciones ya están en «%1$s».</string>
+    <string name="proposal_playlist_added_with_duplicates">%1$d añadidas a «%2$s»; %3$d duplicadas omitidas.</string>
+</resources>

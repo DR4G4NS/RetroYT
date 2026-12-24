@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_title">Retro YT</string>
+    <string name="streaming_headline">Find your next favorite</string>
+    <string name="streaming_subtitle">Music from YouTube, in Retro YT.</string>
+    <string name="streaming_search_hint">Music or link</string>
+    <string name="streaming_search">Search music</string>
+    <string name="streaming_focus">Focus</string>
+    <string name="streaming_relax">Unwind</string>
+    <string name="streaming_energy">Energy</string>
+    <string name="streaming_results">Songs</string>
+    <string name="streaming_results_for">Results for “%1$s”</string>
+    <string name="streaming_idle_title">Find music and videos</string>
+    <string name="streaming_idle_message">Search for a song or choose a mood to start exploring.</string>
+    <string name="streaming_empty_title">No songs found</string>
+    <string name="streaming_empty_message">Try a different song or artist.</string>
+    <string name="streaming_error_title">Could not load music</string>
+    <string name="streaming_error_message">Check your connection and try again. YouTube may temporarily limit requests.</string>
+    <string name="streaming_error_network">The connection failed or timed out. Check your network and try again.</string>
+    <string name="streaming_error_blocked">YouTube is temporarily limiting requests. Please try again later.</string>
+    <string name="streaming_error_unavailable">This content is unavailable in your region or requires an account. Try another song.</string>
+    <string name="streaming_error_unsupported">No supported audio stream is available. Try another song.</string>
+    <string name="streaming_retry">Try again</string>
+    <string name="streaming_loading">Searching YouTube…</string>
+    <string name="streaming_watch_video">Watch video</string>
+    <string name="streaming_provider_notice">Explore music in Retro YT. Connect your account to import your YouTube library.</string>
+    <string name="streaming_play_track">Play %1$s by %2$s</string>
+    <string name="streaming_add_to_queue">Add %1$s to queue</string>
+    <string name="streaming_added_to_queue">Added to queue</string>
+    <string name="streaming_queue">Online queue</string>
+    <string name="streaming_queue_position">%1$d of %2$d</string>
+    <string name="streaming_queue_empty">Choose a song first</string>
+    <string name="streaming_queue_full">The queue is full.</string>
+    <string name="streaming_play">Play</string>
+    <string name="streaming_pause">Pause</string>
+    <string name="streaming_previous">Previous song</string>
+    <string name="streaming_next">Next song</string>
+    <string name="streaming_stop">Stop online playback</string>
+    <string name="streaming_seek">Playback position</string>
+    <string name="streaming_connecting">Connecting to player…</string>
+    <string name="streaming_connection_error">Could not connect to the player. Try again.</string>
+    <string name="streaming_buffering">Loading audio…</string>
+    <string name="streaming_playback_error">This song could not be played. Retry or choose another song.</string>
+    <string name="streaming_playback_retry">Retry playback</string>
+    <string name="streaming_duration_unknown">—:—</string>
+    <string name="streaming_duration_format" translatable="false">%1$d:%2$02d</string>
+    <string name="streaming_time_description">%1$s of %2$s</string>
+    <string name="streaming_open_youtube">Open in YouTube Music</string>
+    <string name="streaming_open_youtube_unavailable">No app can open this link</string>
+</resources>

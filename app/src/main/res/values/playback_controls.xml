@@ -1,0 +1,58 @@
+<resources>
+    <style name="MovieAction" parent="StreamingControl">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="iconTint">?attr/colorOnSurface</item>
+        <item name="iconSize">28dp</item>
+        <item name="cornerRadius">26dp</item>
+    </style>
+    <style name="DownloadType" parent="RetroLibraryFilter">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="ensureMinTouchTargetSize">true</item>
+        <item name="chipStartPadding">8dp</item>
+        <item name="chipEndPadding">8dp</item>
+    </style>
+    <style name="GlassClarityStep" parent="Widget.Material3.Button.TextButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:padding">0dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:insetLeft">2dp</item>
+        <item name="android:insetRight">2dp</item>
+    </style>
+    <string name="clarity_minus" translatable="false">−</string>
+    <string name="clarity_plus" translatable="false">+</string>
+    <string name="clarity_less">Reduce transparency by one percent</string>
+    <string name="clarity_more">Increase transparency by one percent</string>
+    <string name="local_movie">Local video</string>
+    <string name="local_movie_error">Could not play this video</string>
+    <string name="movie_back_ten">Back 10 seconds</string>
+    <string name="movie_ahead_ten">Forward 10 seconds</string>
+    <string name="movie_fit">Fit to screen</string>
+    <string name="movie_zoom">Fill screen</string>
+    <string name="movie_show_controls">Show or hide controls</string>
+    <string name="movie_resolution">%1$d × %2$d</string>
+    <string name="downloads_find">Find in downloads</string>
+    <string name="videos_find">Find on this device</string>
+    <string name="downloads_no_match">No matches. Try another title or artist.</string>
+    <string name="downloads_filter_all">All</string>
+    <string name="downloads_filter_audio">Audio</string>
+    <string name="downloads_filter_video">Video</string>
+    <string name="downloads_filter_active">In progress</string>
+    <string name="downloads_filter_issues">Errors</string>
+    <string name="downloads_counts">%1$d of %2$d</string>
+    <string name="downloads_active">%1$d in progress</string>
+    <string name="downloads_empty_title">Your downloads</string>
+    <string name="videos_empty_title">Videos on this device</string>
+    <string name="downloads_reset">Clear filters</string>
+    <string name="downloads_cancel_title">Cancel this download?</string>
+    <string name="downloads_continue">Keep downloading</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_queue_now">Now</string>
+    <string name="streaming_queue_next">Up next</string>
+    <string name="streaming_queue_history">History</string>
+    <string name="streaming_queue_removed">Removed %1$s from queue</string>
+</resources>

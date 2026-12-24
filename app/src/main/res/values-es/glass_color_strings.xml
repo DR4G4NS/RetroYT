@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_recent_short">Recientes</string>
+    <string name="home_top_short">Más escuchadas</string>
+    <string name="glass_color_title">Color del cristal</string>
+    <string name="glass_appearance_title">Color y transparencia</string>
+    <string name="glass_appearance_summary">%1$s · %2$d%% de transparencia</string>
+    <string name="glass_transparency">Transparencia</string>
+    <string name="glass_transparency_value">%1$d%%</string>
+    <string name="glass_transparency_hint">Más transparente, más prisma</string>
+    <string name="glass_color_default">Predeterminado</string>
+    <string name="glass_color_custom">Color personalizado</string>
+    <string name="glass_color_wheel">Rueda de color</string>
+    <string name="glass_color_hex">Color hexadecimal</string>
+    <string name="glass_color_invalid">Usa 6 dígitos hexadecimales</string>
+    <string name="glass_color_preview">Cristal</string>
+    <string name="glass_color_apply">Aplicar</string>
+</resources>

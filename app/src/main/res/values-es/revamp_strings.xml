@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_discovery_title">Escucha a tu manera</string>
+    <string name="home_discovery_description">Tus favoritos sin conexión y nuevos descubrimientos, juntos.</string>
+    <string name="home_library_loading">Tu música en este dispositivo</string>
+    <string name="home_library_empty">Tu biblioteca local está vacía</string>
+    <string name="home_library_empty_description">Añade música a tu dispositivo o explora YouTube Music para encontrar tu próximo favorito.</string>
+    <plurals name="home_library_song_count">
+        <item quantity="one">%d canción en este dispositivo</item>
+        <item quantity="other">%d canciones en este dispositivo</item>
+    </plurals>
+    <string name="home_open_streaming">Explorar RetroYT</string>
+    <string name="home_open_library">Abrir biblioteca local</string>
+    <string name="home_refresh_mix">Actualizar canciones sugeridas</string>
+    <string name="home_play_mix">Reproducir tu mezcla sugerida</string>
+    <string name="home_play_song">Reproducir %1$s de %2$s</string>
+    <string name="home_edit_profile">Editar tu perfil</string>
+    <string name="empty_library_discovery">Busca música en tu biblioteca o explora en línea.</string>
+</resources>

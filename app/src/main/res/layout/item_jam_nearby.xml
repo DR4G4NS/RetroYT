@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:minHeight="72dp" android:paddingVertical="8dp">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:layout_width="32dp" android:layout_height="32dp" android:layout_marginEnd="12dp"
+        android:src="@drawable/ic_jam" android:tint="?android:attr/textColorPrimary"
+        android:importantForAccessibility="no" />
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/nearbyName" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1" android:textAppearance="@style/TextViewSubtitle1"
+        android:maxLines="2" android:ellipsize="end" />
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/joinNearby" style="@style/JamOutlineButton"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="8dp" android:minHeight="48dp" android:text="@string/jam_join" />
+</LinearLayout>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="24dp">
+        <code.name.monkey.retromusic.views.GlassColorWheelView
+            android:id="@+id/colorWheel" android:layout_width="match_parent"
+            android:layout_height="184dp" android:contentDescription="@string/glass_color_wheel" />
+        <FrameLayout android:layout_width="match_parent" android:layout_height="64dp"
+            android:layout_marginTop="16dp" android:background="@drawable/glass_preview_light">
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/colorPreview" android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:importantForAccessibility="no" app:cardCornerRadius="28dp"
+                app:cardElevation="0dp" app:strokeWidth="1dp">
+                <com.google.android.material.textview.MaterialTextView
+                    android:layout_width="match_parent" android:layout_height="match_parent"
+                    android:gravity="center" android:text="@string/glass_color_preview"
+                    android:textAppearance="@style/TextViewSubtitle1" />
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+        <com.google.android.material.textfield.TextInputLayout
+            android:id="@+id/colorInput" android:layout_width="match_parent"
+            android:layout_height="wrap_content" android:layout_marginTop="16dp"
+            android:hint="@string/glass_color_hex" app:prefixText="#">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/colorHex" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:inputType="textCapCharacters|textNoSuggestions"
+                android:maxLines="1" android:maxLength="6" android:imeOptions="actionDone" />
+        </com.google.android.material.textfield.TextInputLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:gravity="center_vertical">
+            <com.google.android.material.textview.MaterialTextView
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:text="@string/glass_transparency"
+                android:labelFor="@id/transparency" android:textAppearance="@style/TextViewSubtitle1" />
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/transparencyValue" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textAppearance="@style/TextViewBody2"
+                android:importantForAccessibility="no" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center_vertical" android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/less" style="@style/GlassClarityStep"
+                android:text="@string/clarity_minus" android:contentDescription="@string/clarity_less" />
+            <com.google.android.material.slider.Slider
+                android:id="@+id/transparency" android:layout_width="0dp" android:layout_weight="1"
+                android:layout_height="48dp" android:valueFrom="0" android:valueTo="100"
+                android:stepSize="1" app:tickVisible="false" app:labelBehavior="gone"
+                android:contentDescription="@string/glass_transparency" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/more" style="@style/GlassClarityStep"
+                android:text="@string/clarity_plus" android:contentDescription="@string/clarity_more" />
+        </LinearLayout>
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="@string/glass_transparency_hint" android:textAppearance="@style/TextViewBody2"
+            android:textColor="?android:attr/textColorSecondary" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

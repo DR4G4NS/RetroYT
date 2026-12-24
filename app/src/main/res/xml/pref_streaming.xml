@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.preference.PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreferenceCategory
+        android:layout="@layout/preference_category_title"
+        android:title="@string/streaming_settings_playback">
+        <androidx.preference.Preference
+            android:key="retro_yt_equalizer"
+            android:layout="@layout/list_item_view"
+            android:title="@string/equalizer"
+            android:persistent="false" />
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEListPreference
+            android:key="retro_yt_quality"
+            android:layout="@layout/list_item_view"
+            android:title="@string/streaming_quality"
+            android:entries="@array/retro_yt_quality_titles"
+            android:entryValues="@array/retro_yt_quality_values"
+            android:persistent="false"
+            android:negativeButtonText="@null" android:positiveButtonText="@null" />
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEListPreference
+            android:key="retro_yt_mobile_quality"
+            android:layout="@layout/list_item_view"
+            android:title="@string/streaming_settings_mobile_quality"
+            android:entries="@array/retro_yt_mobile_quality_titles"
+            android:entryValues="@array/retro_yt_mobile_quality_values"
+            android:persistent="false"
+            android:negativeButtonText="@null" android:positiveButtonText="@null" />
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATESwitchPreference
+            android:key="retro_yt_data_saver"
+            android:layout="@layout/list_item_view_switch"
+            android:title="@string/streaming_settings_data_saver"
+            android:summary="@string/streaming_settings_data_saver_summary"
+            android:persistent="false" />
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreference
+            android:key="retro_yt_quality_info"
+            android:layout="@layout/list_item_view"
+            android:title="@string/streaming_settings_quality_info"
+            android:summary="@string/streaming_settings_quality_info_summary"
+            android:selectable="false" />
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreference
+            android:key="retro_yt_clear_cache"
+            android:layout="@layout/list_item_view"
+            android:title="@string/streaming_settings_clear_cache"
+            android:summary="@string/streaming_settings_clear_cache_summary" />
+    </code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreferenceCategory>
+    <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreferenceCategory
+        android:layout="@layout/preference_category_title"
+        android:title="@string/streaming_settings_library">
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreference
+            android:key="retro_yt_account"
+            android:layout="@layout/list_item_view"
+            android:title="@string/account_title"
+            android:summary="@string/streaming_settings_account_summary" />
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATESwitchPreference
+            android:key="retro_yt_downloads_wifi"
+            android:layout="@layout/list_item_view_switch"
+            android:title="@string/streaming_settings_wifi_downloads"
+            android:summary="@string/streaming_settings_wifi_downloads_summary"
+            android:persistent="false" />
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATEListPreference
+            android:key="retro_yt_mp3_engine"
+            android:layout="@layout/list_item_view"
+            android:title="@string/streaming_settings_mp3_engine"
+            android:entries="@array/retro_yt_mp3_engine_titles"
+            android:entryValues="@array/retro_yt_mp3_engine_values"
+            android:persistent="false"
+            android:negativeButtonText="@null" android:positiveButtonText="@null" />
+        <code.name.monkey.appthemehelper.common.prefs.supportv7.ATESwitchPreference
+            android:key="retro_yt_startup"
+            android:layout="@layout/list_item_view_switch"
+            android:title="@string/streaming_settings_startup"
+            android:summary="@string/streaming_settings_startup_summary"
+            android:persistent="false" />
+    </code.name.monkey.appthemehelper.common.prefs.supportv7.ATEPreferenceCategory>
+</androidx.preference.PreferenceScreen>

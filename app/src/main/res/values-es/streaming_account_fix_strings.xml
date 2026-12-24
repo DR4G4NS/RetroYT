@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_error_timeout">GmsCore no respondió a tiempo. Abre Gestionar GmsCore, revisa tu cuenta y sus restricciones de batería, y vuelve a intentarlo.</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_settings_title">RetroYT</string>
+    <string name="streaming_settings_summary">Cuenta, calidad, consumo de datos y descargas</string>
+    <string name="streaming_settings_playback">Reproducción y datos</string>
+    <string name="streaming_settings_library">Biblioteca y descargas</string>
+    <string name="streaming_settings_mobile_quality">Calidad automática con datos móviles</string>
+    <string name="streaming_settings_data_saver">Ahorrar datos siempre</string>
+    <string name="streaming_settings_data_saver_summary">Usa el audio y vídeo de menor consumo en todas las redes. También respeta el ahorro de datos de Android.</string>
+    <string name="streaming_settings_quality_info">Calidad de la fuente original</string>
+    <string name="streaming_settings_quality_info_summary">Automático usa la mejor fuente en Wi-Fi sin medición y la calidad que elijas con datos móviles. Máxima selecciona la mejor fuente original disponible; convertir a 320 kbps no mejora su calidad original.</string>
+    <string name="streaming_settings_clear_cache">Limpiar caché de reproducción</string>
+    <string name="streaming_settings_clear_cache_summary">Libera el espacio de canciones y vídeos almacenados temporalmente. Conserva tus descargas, favoritos y listas.</string>
+    <string name="streaming_cache_cleared">Caché de reproducción de RetroYT eliminada</string>
+    <string name="streaming_cache_clear_failed">No se pudo limpiar toda la caché. Inténtalo de nuevo.</string>
+    <string name="streaming_settings_account_summary">Conecta YouTube y sincroniza tus favoritos y biblioteca</string>
+    <string name="streaming_settings_wifi_downloads">Descargar solo con Wi-Fi sin medición</string>
+    <string name="streaming_settings_wifi_downloads_summary">Las descargas esperan una red sin medición para evitar consumir tus datos móviles.</string>
+    <string name="streaming_settings_mp3_engine">Conversión MP3</string>
+    <string name="streaming_settings_mp3_fidelity">Mayor fidelidad</string>
+    <string name="streaming_settings_mp3_fast">Más rápida</string>
+    <string name="streaming_settings_mp3_engine_summary">Elige fidelidad o rapidez para las nuevas descargas MP3.</string>
+    <string name="streaming_settings_mp3_fidelity_summary">Conserva más detalles de la música. Se aplica a las nuevas descargas MP3.</string>
+    <string name="streaming_settings_mp3_fast_summary">Convierte más rápido, pero puede sonar menos fiel. Usa mayor fidelidad si el audio no es compatible.</string>
+    <string name="streaming_settings_startup">Iniciar en RetroYT</string>
+    <string name="streaming_settings_startup_summary">Abre RetroYT al iniciar la app.</string>
+    <string name="liquid_glass_theme_name">Liquid Glass</string>
+</resources>

@@ -1,0 +1,7 @@
+<!-- Original schematic illustration for RetroYT. GPL-3.0-or-later. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="120dp" android:viewportWidth="120" android:viewportHeight="120">
+    <path android:fillColor="#132039" android:pathData="M0,0h120v120h-120z" />
+    <path android:fillColor="#35657A" android:pathData="M8,8h64v64h-64z" />
+    <path android:fillColor="#72DFBE" android:pathData="M18.666666666666668,40.0a21.333333333333332,21.333333333333332 0,1 0,42.666666666666664 0a21.333333333333332,21.333333333333332 0,1 0,-42.666666666666664 0" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:ignore="MissingTranslation">
+    <string name="retro_yt_shuffle_off">Shuffle off</string>
+    <string name="retro_yt_shuffle_random">Random</string>
+    <string name="retro_yt_shuffle_smart">Smart shuffle</string>
+    <string name="retro_yt_shuffle_mode_label">Shuffle: %1$s</string>
+</resources>

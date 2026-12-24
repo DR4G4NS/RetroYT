@@ -1,0 +1,434 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+    <code.name.monkey.retromusic.util.theme.GlassToolbar
+        android:id="@+id/toolbar"
+        style="@style/Toolbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        app:title="@string/streaming_now_playing"
+        app:titleCentered="true"
+        app:navigationIcon="@drawable/ic_keyboard_arrow_down"
+        app:navigationContentDescription="@string/streaming_close_player"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/content"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        app:layout_constraintWidth_max="920dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toTopOf="@id/downloadActions">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="top"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="20dp">
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="2"
+                android:orientation="vertical"
+                android:paddingEnd="16dp">
+                <code.name.monkey.retromusic.util.theme.GlassTabLayout
+                    android:id="@+id/pages"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:background="@android:color/transparent"
+                    app:tabMode="fixed"
+                    app:tabGravity="fill" app:tabPaddingStart="2dp" app:tabPaddingEnd="2dp"
+                    app:tabIndicatorFullWidth="false"
+                    app:tabIndicatorHeight="3dp"
+                    app:tabTextAppearance="@style/TextViewBody2" />
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp">
+                    <FrameLayout
+                        android:id="@+id/artworkPanel"
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        app:layout_constraintDimensionRatio="1:1"
+                        app:layout_constraintWidth_max="240dp"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent">
+                        <com.google.android.material.imageview.ShapeableImageView
+                            android:id="@+id/artwork"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:importantForAccessibility="no"
+                            android:scaleType="centerCrop"
+                            app:shapeAppearanceOverlay="@style/StreamingPlayerArtworkShape" />
+                        <code.name.monkey.retromusic.streaming.lyrics.StreamingLyricsView
+                            android:id="@+id/lyrics"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:visibility="gone" />
+                        <androidx.media3.ui.PlayerView
+                            android:id="@+id/video"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:contentDescription="@string/retro_yt_player_video"
+                            android:visibility="gone"
+                            app:use_controller="true"
+                            app:show_timeout="3000"
+                            app:auto_show="true"
+                            app:resize_mode="fit"
+                            app:show_buffering="when_playing" />
+                    </FrameLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/fullscreen"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:visibility="gone"
+                    android:text="@string/retro_yt_player_fullscreen"
+                    app:icon="@drawable/ic_fullscreen"
+                    app:iconGravity="textStart" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="3"
+                android:orientation="vertical"
+                android:paddingStart="8dp">
+                <code.name.monkey.retromusic.views.StreamingMarqueeTextView
+                    android:id="@+id/title"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginTop="12dp"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    android:textAppearance="@style/TextViewHeadline6"
+                    android:text="@string/streaming_queue_empty" />
+                <code.name.monkey.retromusic.views.StreamingMarqueeTextView
+                    android:id="@+id/artist"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginTop="4dp"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:textAppearance="@style/TextViewBody1"
+                    android:textColor="?android:attr/textColorSecondary" />
+                <LinearLayout
+                    android:id="@+id/playbackStatus"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+                    <com.google.android.material.progressindicator.CircularProgressIndicator
+                        android:id="@+id/buffering"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:indeterminate="true"
+                        app:indicatorSize="20dp"
+                        app:trackThickness="2dp" />
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/status"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:paddingStart="8dp"
+                        android:paddingEnd="8dp"
+                        android:accessibilityLiveRegion="polite"
+                        android:textAppearance="@style/TextViewBody2" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/retry"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:minHeight="48dp"
+                        android:text="@string/streaming_retry" />
+                </LinearLayout>
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/modeSummary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center"
+                    android:importantForAccessibility="no"
+                    android:textAppearance="@style/TextViewCaption"
+                    android:visibility="gone" />
+                <LinearLayout android:id="@+id/tools" android:background="@drawable/player_tools"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:gravity="center"
+                    android:orientation="horizontal">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/addPlaylist"
+                        style="@style/retro_yt_player_action"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:minHeight="48dp"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="0dp"
+                        android:layout_weight="1"
+                        android:contentDescription="@string/streaming_add_playlist"
+                        app:icon="@drawable/ic_playlist_add" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/timer"
+                        style="@style/retro_yt_player_action"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:minHeight="48dp"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="0dp"
+                        android:layout_weight="1"
+                        android:contentDescription="@string/streaming_sleep_timer"
+                        app:icon="@drawable/ic_sleep_timer" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/quality" android:textStyle="bold"
+                        style="@style/retro_yt_player_action"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:minHeight="48dp"
+                        android:layout_marginStart="0dp"
+                        android:layout_marginEnd="0dp"
+                        android:layout_weight="1"
+                        android:contentDescription="@string/streaming_quality"
+                        android:maxLines="2"
+                        android:ellipsize="end"
+                        android:text="@string/retro_yt_player_quality_maximum"
+                        android:textAppearance="@style/TextViewCaption" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/shuffle"
+                        style="@style/StreamingPlayerModeControl"
+                        android:layout_width="0dp"
+                        android:layout_height="56dp"
+                        android:layout_weight="1"
+                        android:contentDescription="@string/streaming_shuffle_off"
+                        app:icon="@drawable/ic_shuffle" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/repeat"
+                        style="@style/StreamingPlayerModeControl"
+                        android:layout_width="0dp"
+                        android:layout_height="56dp"
+                        android:layout_weight="1"
+                        android:contentDescription="@string/streaming_repeat_off"
+                        app:icon="@drawable/ic_repeat" />
+                </LinearLayout>
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/audioDetails"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center"
+                    android:maxLines="1"
+                    android:ellipsize="end"
+                    android:textAppearance="@style/TextViewCaption"
+                    android:textColor="?android:attr/textColorSecondary"
+                    android:visibility="gone" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/favoriteSync"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:visibility="gone"
+                    android:accessibilityLiveRegion="polite"
+                    android:textAppearance="@style/TextViewCaption" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/download"
+                        style="@style/Widget.Material3.Button.TonalButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="4dp"
+                        android:minWidth="48dp"
+                        android:minHeight="48dp"
+                        android:maxLines="2"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:text="@string/retro_yt_player_download_action"
+                        android:contentDescription="@string/retro_yt_player_download"
+                        app:cornerRadius="24dp"
+                        app:icon="@drawable/ic_retro_yt_download"
+                        app:iconSize="20dp"
+                        app:iconGravity="textStart" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/downloads"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:layout_marginStart="4dp"
+                        android:minWidth="48dp"
+                        android:minHeight="48dp"
+                        android:maxLines="2"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:text="@string/retro_yt_player_downloads_action"
+                        android:contentDescription="@string/retro_yt_player_downloads"
+                        app:cornerRadius="24dp"
+                        app:icon="@drawable/ic_folder"
+                        app:iconSize="20dp"
+                        app:iconGravity="textStart" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout
+        android:id="@+id/downloadActions"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="0dp"
+        android:paddingBottom="8dp"
+        app:layout_constraintWidth_max="600dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <com.google.android.material.slider.Slider
+            android:id="@+id/seek"
+            style="@style/MusicProgressSlider"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="0dp"
+            android:contentDescription="@string/streaming_seek"
+            android:enabled="false"
+            android:value="0.0"
+            android:valueFrom="0.0"
+            android:valueTo="1.0"
+            app:trackHeight="5dp" app:labelBehavior="floating" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/elapsed" android:layout_marginStart="10dp" android:fontFamily="sans-serif-medium"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/streaming_duration_unknown"
+                android:textAppearance="@style/TextViewCaption" />
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/duration" android:layout_marginEnd="10dp" android:fontFamily="sans-serif-medium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/streaming_duration_unknown"
+                android:textAppearance="@style/TextViewCaption" />
+        </LinearLayout>
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="0dp"
+            android:gravity="center"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/favorite"
+                style="@style/retro_yt_player_action"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:minHeight="48dp"
+                android:layout_marginStart="0dp"
+                android:layout_marginEnd="0dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/streaming_add_favorite"
+                app:icon="@drawable/ic_favorite_border" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/previous"
+                style="@style/retro_yt_player_control"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/streaming_previous"
+                app:icon="@drawable/ic_skip_previous"
+                app:iconSize="32dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/playPause"
+                style="@style/Widget.Material3.Button.Icon"
+                android:layout_width="72dp"
+                android:layout_height="72dp"
+                android:layout_marginStart="4dp"
+                android:layout_marginEnd="4dp"
+                android:contentDescription="@string/streaming_play"
+                android:insetTop="0dp"
+                android:insetBottom="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"
+                android:padding="18dp"
+                app:cornerRadius="36dp"
+                app:icon="@drawable/ic_play_arrow"
+                app:iconSize="36dp"
+                app:iconTint="?attr/colorOnPrimary"
+                app:iconGravity="textStart"
+                app:iconPadding="0dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/next"
+                style="@style/retro_yt_player_control"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/streaming_next"
+                app:icon="@drawable/ic_skip_next"
+                app:iconSize="32dp" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/queue"
+                style="@style/retro_yt_player_action"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:minHeight="48dp"
+                android:layout_marginStart="0dp"
+                android:layout_marginEnd="0dp"
+                android:layout_weight="1"
+                android:contentDescription="@string/streaming_queue"
+                app:icon="@drawable/ic_queue_music" />
+        </LinearLayout>
+    </LinearLayout>
+    <include android:id="@+id/localVideo" layout="@layout/include_local_video"
+        android:layout_width="0dp" android:layout_height="0dp"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+    <FrameLayout
+        android:id="@+id/fullscreenContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@android:color/black"
+        android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/exitFullscreen"
+            style="@style/StreamingControl"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_margin="8dp"
+            android:layout_gravity="top|end"
+            android:contentDescription="@string/retro_yt_player_exit_fullscreen"
+            app:backgroundTint="#CC202124"
+            app:cornerRadius="24dp"
+            app:icon="@drawable/ic_close"
+            app:iconTint="@android:color/white" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

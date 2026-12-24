@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_download_resuming">Esperando para reanudar automáticamente…</string>
+    <string name="streaming_download_network_failed">Descarga interrumpida. Revisa tu conexión y pulsa Reintentar.</string>
+    <string name="streaming_download_timeout_failed">La descarga tardó demasiado. Pulsa Reintentar para intentarlo de nuevo.</string>
+</resources>

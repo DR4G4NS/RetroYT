@@ -1,0 +1,39 @@
+# Cuentas de Streaming y ReVanced GmsCore
+
+RetroYT usa el proveedor Android `app.revanced.android.gms` y cuentas de tipo `app.revanced` para biblioteca, playlists, favoritos, letras y recomendaciones de la cuenta. La reproducción continúa mediante NewPipe. La conexión no concede ventajas Premium ni reproduce la lógica privada de recomendaciones de YouTube Music.
+
+## Conexión y recuperación
+
+1. La disponibilidad del paquete y su autenticador se comprueban fuera del hilo principal. El panel ofrece instalar el proveedor oficial, activarlo o abrir sus ajustes según el estado real.
+2. Conectar y reconectar abren el selector Android restringido a `app.revanced`. Esto renueva la visibilidad de la cuenta para Retro y permite sustituir una cuenta eliminada o renombrada. Un fallo no borra la selección guardada; desconectar sí la borra.
+3. Se prefiere el servicio exportado `com.google.android.gms.auth.GetToken` con el contrato `IAuthManagerService.getTokenWithAccount` y el alcance `oauth2:https://www.googleapis.com/auth/youtube`. La identidad Binder sigue siendo el paquete, UID y PID reales de Retro. La compatibilidad con YouTube Music se configura mediante los metadatos públicos que reconoce GmsCore.
+4. Si esa API no existe, se usa `AccountManager.getAuthToken`. En la actividad antigua `AskPermissionActivity`, Retro comprueba destino, cuenta y alcance antes de conservar su identidad real de llamada: el proveedor antiguo sustituye el paquete por el de compatibilidad, pero después lo compara con el UID original. La corrección mantiene el consentimiento y no cambia las preferencias del proveedor.
+5. La única actividad fuera del proveedor admitida por esta ruta es `android.accounts.GrantCredentialsPermissionActivity`, verificando cuenta, alcance y UID. Se quita su indicador de tarea nueva para esperar correctamente su resultado. Puede preceder al consentimiento OAuth de GmsCore: se permiten dos pantallas distintas como máximo y nunca se reabre una pantalla ya presentada.
+6. Tras volver del consentimiento se pide de nuevo el token. El código de resultado de la actividad no acredita autorización. Cada espera del proveedor tiene 30 segundos; un error de red permite un solo reintento tras 400 ms dentro de ese plazo. El tiempo que el usuario dedica al consentimiento no consume ese límite.
+7. Solo un token válido y correspondiente a la cuenta seleccionada activa el estado conectado. Las peticiones concurrentes comparten la renovación y una generación de sesión impide aceptar respuestas de una cuenta anterior.
+
+## Biblioteca y datos
+
+- Un cliente HTTP separado accede por HTTPS a `music.youtube.com/youtubei/v1`, sin redirecciones ni registros de credenciales. Limita cada respuesta a 8 MiB y cada petición a 25 segundos. Estas interfaces internas pueden cambiar y no tienen un contrato público de estabilidad.
+- La biblioteca pagina playlists y canciones e incluye «Me gusta». La importación guarda cada página y su cursor para continuar después de cancelar o fallar. Una playlist importada contiene identificadores y metadatos; no contiene tokens ni URLs de audio firmadas.
+- Los cambios explícitos de favoritos se sincronizan con la cuenta seleccionada mediante trabajo persistente. Las recomendaciones y letras de cuenta complementan las fuentes públicas; un fallo no debe bloquear la reproducción pública.
+- El panel de cuenta permite pausar la sincronización automática, enviar pendientes manualmente, descartarlos sin quitar los favoritos locales y cambiar de cuenta. Pausar conserva las intenciones en disco y detiene el siguiente envío; una petición ya enviada puede terminar. Descartar afecta solo a la cuenta y revisiones existentes al pulsar, conservando cambios posteriores. El worker comprueba su clave de cuenta después de obtener el bloqueo.
+- Actualizar listas consulta YouTube. Guardar una lista crea una copia en el dispositivo; editar esa copia no modifica la lista de YouTube. El estado de sincronización describe cambios de favoritos pendientes, no una sincronización bidireccional de playlists.
+- El token solo permanece en memoria de Retro y en la caché administrada por GmsCore. Se guarda únicamente el nombre de la cuenta elegida en un archivo privado de `noBackupFilesDir` para restaurar la selección; ese dato no es una contraseña y no entra en respaldos. El estado de favoritos pendientes y las referencias de listas usan una clave de cuenta derivada con SHA-256.
+- Desconectar elimina la selección local, cancela la sincronización asociada e invalida el token cuando es posible. No elimina la cuenta del dispositivo ni las playlists importadas.
+- Un 401 permite una sola renovación por petición. Red, permisos y formato inválido se distinguen en el panel. Los errores y diagnósticos no incluyen correos, cuerpos HTTP, cabeceras ni tokens.
+
+## Fuentes y verificación
+
+Se volvió a comprobar el código oficial de [ReVanced/GmsCore](https://github.com/ReVanced/GmsCore), revisión `776a8fb7a3887fdee24df854b673dc79df5c9da7`:
+
+- [Contrato Binder](https://github.com/ReVanced/GmsCore/blob/776a8fb7a3887fdee24df854b673dc79df5c9da7/play-services-auth-base/src/main/aidl/com/google/android/auth/IAuthManagerService.aidl) y [AuthManagerServiceImpl](https://github.com/ReVanced/GmsCore/blob/776a8fb7a3887fdee24df854b673dc79df5c9da7/play-services-core/src/main/java/org/microg/gms/auth/AuthManagerServiceImpl.java): transacciones, identidad de llamada, respuesta y recuperación. El proveedor clasifica también una cuenta inexistente como error de red; por eso reconectar debe permitir elegir otra cuenta.
+- [AccountAuthenticator](https://github.com/ReVanced/GmsCore/blob/776a8fb7a3887fdee24df854b673dc79df5c9da7/play-services-core/src/main/java/org/microg/gms/auth/loginservice/AccountAuthenticator.java) y [AskPermissionActivity](https://github.com/ReVanced/GmsCore/blob/776a8fb7a3887fdee24df854b673dc79df5c9da7/play-services-core/src/main/java/org/microg/gms/auth/AskPermissionActivity.java): discrepancia del paquete de consentimiento antiguo y verificación de UID/PID.
+- [AccountManager de Android](https://developer.android.com/reference/android/accounts/AccountManager#newChooseAccountIntent(android.accounts.Account,%20java.util.List%3Candroid.accounts.Account%3E,%20java.lang.String[],%20java.lang.String,%20java.lang.String,%20java.lang.String[],%20android.os.Bundle)): el selector hace visible la cuenta elegida para la aplicación.
+- [AccountManagerService de AOSP](https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/services/core/java/com/android/server/accounts/AccountManagerService.java): construcción del consentimiento de credenciales Android con cuenta, alcance, UID y tarea nueva.
+
+`AccountTokenFlowTest` cubre consentimiento secuencial, denegación sin bucles, caché, límites, cancelación y reintento de red. `AccountConsentPolicyTest` cubre destinos permitidos y rechazo de cuenta/alcance distintos. Las pruebas de sesión, importación, proyecciones y parsers verifican por separado concurrencia y respuestas.
+
+Estas comprobaciones de código no sustituyen un inicio de sesión real. No se ha reproducido el fallo del ZTE Blade V70 Max ni se ha validado en esta revisión la emisión de tokens con una cuenta Google autorizada. Quedan por comprobar en ese dispositivo: selección, consentimiento, red intermitente, rotación durante consentimiento, renovación, playlists privadas y desconexión. La rotación cancela el trabajo del diálogo; puede requerir volver a conectar. No se guarda una contraseña ni se solicita desactivar protecciones del sistema.
+
+La alternativa oficial para distribución propia requiere un proyecto Google Cloud, clientes OAuth registrados para cada paquete/firma y alcances autorizados. La API de datos de YouTube permite operaciones de biblioteca, pero no reemplaza la reproducción de audio de YouTube Music; véase [OAuth nativo de Google](https://developers.google.com/identity/protocols/oauth2/native-app).

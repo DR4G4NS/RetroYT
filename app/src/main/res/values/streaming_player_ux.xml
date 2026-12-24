@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_player_download_action">Download</string>
+    <string name="retro_yt_player_downloads_action">Downloads</string>
+    <string name="retro_yt_player_fullscreen">Full screen</string>
+    <string name="retro_yt_player_exit_fullscreen">Exit full screen</string>
+</resources>

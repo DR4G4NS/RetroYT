@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_player_video">Vídeo</string>
+    <string name="retro_yt_player_download">Descargar audio o vídeo</string>
+    <string name="retro_yt_player_downloads">Descargas y vídeos locales</string>
+    <string name="retro_yt_like_waiting">Like guardado · pendiente de sincronizar con YouTube</string>
+    <string name="retro_yt_unlike_waiting">Like eliminado · pendiente de sincronizar con YouTube</string>
+    <string name="retro_yt_like_retry">Reintentar sincronización con YouTube</string>
+    <string name="retro_yt_video_unavailable">El vídeo no está disponible. El audio sigue reproduciéndose.</string>
+</resources>

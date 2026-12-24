@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="liquid_glass_window_listener" type="id" />
+    <item name="liquid_glass_scene" type="id" />
+    <item name="liquid_glass_surface" type="id" />
+    <item name="liquid_glass_content" type="id" />
+    <item name="liquid_glass_recycler_listener" type="id" />
+    <color name="glass_live_tint">#A8FFFFFF</color>
+    <color name="glass_specular">#50FFFFFF</color>
+    <item name="liquid_glass_sheet_layout_listener" type="id" />
+    <item name="liquid_glass_backdrop" type="id" />
+    <item name="liquid_glass_motion" type="id" />
+    <item name="liquid_glass_sheet_ambient" type="id" />
+    <color name="glass_background">#EDF1F3</color>
+    <color name="glass_surface">#E8F8FAFC</color>
+    <!-- A clear face over the soft backdrop; navigation retains a stronger legibility wash. -->
+    <color name="glass_pane">#24FFFFFF</color>
+    <color name="glass_control">#63F8FAFC</color>
+    <color name="glass_rim">#58FFFFFF</color>
+    <!-- Active row: bg-background / text-foreground; hover row: bg-white/20. -->
+    <color name="glass_active">#FFFFFF</color>
+    <color name="glass_on_active">#14212B</color>
+    <color name="glass_hover">#33FFFFFF</color>
+    <color name="glass_highlight">#E6FFFFFF</color>
+    <color name="glass_edge">#6891A4B6</color>
+    <color name="glass_on_surface">#14212B</color>
+    <color name="glass_secondary_text">#405263</color>
+    <color name="glass_tint">#DEDDF6</color>
+    <color name="glass_glow">#ACDDE1</color>
+    <style name="Theme.RetroMusic.LiquidGlass" parent="Theme.RetroMusic.FollowSystem">
+        <item name="android:windowBackground">@drawable/liquid_glass_background</item>
+        <item name="android:colorBackground">@color/glass_background</item>
+        <item name="colorSurface">@color/glass_surface</item>
+        <item name="colorSurfaceVariant">@color/glass_tint</item>
+        <!-- Material 3 containers follow the glass hue instead of the baseline purple surfaces;
+             low containers (elevated buttons, sheets) are translucent glass, high ones stay legible. -->
+        <item name="colorSurfaceContainerLowest">@color/glass_pane</item>
+        <item name="colorSurfaceContainerLow">@color/glass_pane</item>
+        <item name="colorSurfaceContainer">@color/glass_surface</item>
+        <item name="colorSurfaceContainerHigh">@color/glass_surface</item>
+        <item name="colorSurfaceContainerHighest">@color/glass_surface</item>
+        <item name="colorOnSurface">@color/glass_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/glass_secondary_text</item>
+        <item name="android:textColorPrimary">@color/glass_on_surface</item>
+        <item name="android:textColorSecondary">@color/glass_secondary_text</item>
+        <item name="materialCardViewStyle">@style/Widget.RetroMusic.LiquidGlass.Card</item>
+        <item name="bottomSheetStyle">@style/Widget.RetroMusic.LiquidGlass.BottomSheet</item>
+        <item name="bottomNavigationStyle">@style/Widget.RetroMusic.LiquidGlass.Navigation</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.RetroMusic.LiquidGlass.Dialog</item>
+        <item name="toolbarStyle">@style/Widget.RetroMusic.LiquidGlass.Toolbar</item>
+    </style>
+    <style name="Widget.RetroMusic.LiquidGlass.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/glass_surface</item>
+        <item name="cardCornerRadius">12dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">0dp</item>
+        <item name="strokeColor">@color/glass_edge</item>
+    </style>
+    <style name="Widget.RetroMusic.LiquidGlass.BottomSheet" parent="BottomSheetStyle">
+        <item name="backgroundTint">@color/glass_pane</item>
+        <item name="android:background">@drawable/liquid_glass_pane</item>
+    </style>
+    <style name="Widget.RetroMusic.LiquidGlass.Navigation" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@drawable/liquid_glass_pane</item>
+        <item name="backgroundTint">@null</item>
+        <item name="elevation">0dp</item>
+    </style>
+    <style name="Widget.RetroMusic.LiquidGlass.Toolbar" parent="Toolbar">
+        <item name="android:background">@drawable/liquid_glass_pane</item>
+        <item name="elevation">0dp</item>
+    </style>
+    <style name="ThemeOverlay.RetroMusic.LiquidGlass.Dialog" parent="MaterialAlertDialogTheme">
+        <item name="colorSurface">@color/glass_pane</item>
+        <item name="colorOnSurface">@color/glass_on_surface</item>
+    </style>
+</resources>

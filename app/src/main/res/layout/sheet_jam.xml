@@ -1,0 +1,278 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="?attr/colorSurface">
+    <code.name.monkey.retromusic.util.theme.GlassToolbar
+        android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="56dp" app:title="@string/jam_title"
+        app:navigationIcon="@drawable/ic_keyboard_arrow_down"
+        app:navigationContentDescription="@string/streaming_close_queue" />
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/feedback" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp" android:layout_marginVertical="8dp" android:textAppearance="@style/TextViewBody2"
+        android:accessibilityLiveRegion="polite" android:visibility="gone" />
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/sessionScroll"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/loading" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:indeterminate="true" android:visibility="gone" />
+
+            <LinearLayout android:id="@+id/setup" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <code.name.monkey.retromusic.util.theme.GlassMaterialCardView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    app:cardCornerRadius="24dp" app:cardElevation="0dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:padding="20dp" android:gravity="center_horizontal" android:orientation="vertical">
+                        <ImageView android:layout_width="40dp" android:layout_height="40dp"
+                            android:src="@drawable/ic_jam" app:tint="?attr/colorPrimary"
+                            android:importantForAccessibility="no" />
+                        <com.google.android.material.textview.MaterialTextView
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp" android:gravity="center" android:text="@string/jam_start_title"
+                            android:textAppearance="@style/TextViewHeadline5" />
+                        <com.google.android.material.textview.MaterialTextView
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="6dp" android:gravity="center"
+                            android:text="@string/jam_intro" android:textAppearance="@style/TextViewBody2" />
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/host" style="@style/JamPrimaryButton"
+                            android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:layout_marginTop="16dp" android:text="@string/jam_host" />
+                    </LinearLayout>
+                </code.name.monkey.retromusic.util.theme.GlassMaterialCardView>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp" android:orientation="horizontal" android:gravity="center_vertical">
+                    <com.google.android.material.textview.MaterialTextView
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="@string/jam_nearby" android:textAppearance="@style/TextViewSubtitle1"
+                        android:id="@+id/nearbyHeading" />
+                    <com.google.android.material.progressindicator.CircularProgressIndicator
+                        android:id="@+id/nearbyProgress" android:layout_width="24dp" android:layout_height="24dp"
+                        android:indeterminate="true" app:indicatorSize="20dp" app:trackThickness="2dp"
+                        android:contentDescription="@string/jam_discovery_searching" />
+                </LinearLayout>
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/nearbyStatus" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:textAppearance="@style/TextViewBody2"
+                    android:accessibilityLiveRegion="polite" />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/nearbySessions" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:nestedScrollingEnabled="false"
+                    android:overScrollMode="never" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/retryDiscovery" style="@style/JamTextButton"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:text="@string/jam_discovery_retry" android:visibility="gone" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/useInvitation" style="@style/JamOutlineButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:minHeight="48dp" android:text="@string/jam_use_invitation" />
+                <LinearLayout android:id="@+id/manualJoin" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/invitationInput" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" app:endIconMode="clear_text"
+                    android:hint="@string/jam_invitation_hint"
+                    app:boxBackgroundMode="outline">
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/invitation" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:inputType="textUri" android:imeOptions="actionDone|flagNoPersonalizedLearning"
+                        android:saveEnabled="false"
+                        android:maxLength="160" android:maxLines="3" android:importantForAutofill="no" />
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/pasteInvitation" style="@style/JamTextButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="@string/jam_invitation_paste" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/join" style="@style/JamPrimaryButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:text="@string/jam_join" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@+id/session" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:visibility="gone">
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/hostAccess" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp" android:textColor="?attr/colorPrimary"
+                    android:accessibilityLiveRegion="polite" android:textAppearance="@style/TextViewSubtitle1" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextViewHeadline6" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/guests" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:textAppearance="@style/TextViewBody2" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp" android:text="@string/jam_members"
+                    android:textAppearance="@style/TextViewSubtitle1" android:id="@+id/membersHeading" />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/members" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp" android:clipToPadding="false" android:overScrollMode="never"
+                    android:nestedScrollingEnabled="false" android:contentDescription="@string/jam_members" />
+                <LinearLayout android:id="@+id/inviteActions" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="12dp">
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/share" style="@style/JamPrimaryButton"
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:minHeight="48dp" android:text="@string/jam_invite" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/copy" style="@style/JamOutlineButton"
+                        android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:layout_marginStart="8dp" android:minHeight="48dp" android:text="@string/jam_copy" />
+                </LinearLayout>
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/manage" style="@style/JamTextButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="48dp" android:text="@string/jam_permissions" />
+                <LinearLayout android:id="@+id/guestSettings" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/acceptGuests" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:minHeight="56dp" android:paddingVertical="8dp" app:switchPadding="16dp" android:text="@string/jam_accept_guests" />
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/jamEveryone"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp" android:text="@string/jam_everyone"
+                        android:textAppearance="@style/TextViewSubtitle1" />
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/allowAdd" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:minHeight="56dp" android:paddingVertical="8dp" app:switchPadding="16dp" android:text="@string/jam_permission_add" />
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/allowEdit" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:minHeight="56dp" android:paddingVertical="8dp" app:switchPadding="16dp" android:text="@string/jam_permission_edit" />
+                    <com.google.android.material.switchmaterial.SwitchMaterial
+                        android:id="@+id/allowControls" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:minHeight="56dp" android:paddingVertical="8dp" app:switchPadding="16dp" android:text="@string/jam_permission_playback" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/removeAll" style="@style/JamTextButton"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:minHeight="48dp" android:text="@string/jam_remove_all" />
+                </LinearLayout>
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/guestPermissions" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:textAppearance="@style/TextViewBody2" />
+                <code.name.monkey.retromusic.util.theme.GlassMaterialCardView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp" app:cardCornerRadius="24dp" app:cardElevation="0dp">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:orientation="vertical" android:padding="16dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center_vertical">
+                            <androidx.appcompat.widget.AppCompatImageView
+                                android:id="@+id/nowArtwork" android:layout_width="56dp" android:layout_height="56dp"
+                                android:layout_marginEnd="12dp" android:scaleType="centerCrop"
+                                android:importantForAccessibility="no" />
+                            <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                                android:layout_weight="1" android:orientation="vertical">
+                                <com.google.android.material.textview.MaterialTextView
+                                    android:id="@+id/nowPlaying" android:layout_width="match_parent" android:layout_height="wrap_content"
+                                    android:textAppearance="@style/TextViewSubtitle1" android:textStyle="bold"
+                                    android:maxLines="2" android:ellipsize="end" />
+                                <com.google.android.material.textview.MaterialTextView
+                                    android:id="@+id/nowArtist" android:layout_width="match_parent" android:layout_height="wrap_content"
+                                    android:layout_marginTop="4dp" android:textAppearance="@style/TextViewBody2"
+                                    android:textColor="?android:attr/textColorSecondary" android:maxLines="2" android:ellipsize="end" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <com.google.android.material.slider.Slider
+                            android:id="@+id/progress" android:layout_width="match_parent" android:layout_height="48dp"
+                            android:layout_marginTop="8dp" android:valueFrom="0" android:valueTo="1"
+                            android:contentDescription="@string/jam_seek" app:labelBehavior="gone" />
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+                            <com.google.android.material.textview.MaterialTextView
+                                android:id="@+id/position" android:layout_width="0dp" android:layout_height="wrap_content"
+                                android:layout_weight="1" android:textAppearance="@style/TextViewCaption" />
+                            <com.google.android.material.textview.MaterialTextView
+                                android:id="@+id/duration" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                                android:textAppearance="@style/TextViewCaption" />
+                        </LinearLayout>
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                            android:orientation="horizontal" android:gravity="center">
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/previous" style="@style/JamTextButton"
+                                android:layout_width="64dp" android:layout_height="56dp" android:minWidth="48dp"
+                                android:contentDescription="@string/streaming_previous" app:icon="@drawable/ic_skip_previous"
+                                app:iconGravity="textStart" app:iconPadding="0dp" />
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/playPause" style="@style/JamPrimaryButton"
+                                android:layout_width="64dp" android:layout_height="56dp"
+                                android:layout_marginHorizontal="16dp" android:minWidth="48dp"
+                                android:contentDescription="@string/streaming_play" app:icon="@drawable/ic_play_arrow"
+                                app:iconGravity="textStart" app:iconPadding="0dp" />
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/next" style="@style/JamTextButton"
+                                android:layout_width="64dp" android:layout_height="56dp" android:minWidth="48dp"
+                                android:contentDescription="@string/streaming_next" app:icon="@drawable/ic_skip_next"
+                                app:iconGravity="textStart" app:iconPadding="0dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                </code.name.monkey.retromusic.util.theme.GlassMaterialCardView>
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/addMusic" style="@style/JamPrimaryButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp" android:minHeight="48dp" android:text="@string/jam_add_music"
+                    app:icon="@drawable/ic_search" app:iconGravity="textStart" />
+
+                <com.google.android.material.textview.MaterialTextView
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp" android:layout_marginBottom="12dp"
+                    android:id="@+id/queueTitle" android:text="@string/jam_queue"
+                    android:textAppearance="@style/TextViewSubtitle1" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/queueEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="@string/jam_empty" android:textAppearance="@style/TextViewBody2" />
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/queue" android:layout_width="match_parent" android:layout_height="320dp"
+                    android:clipToPadding="false" android:overScrollMode="never" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/stop" style="@style/JamTextButton"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp" android:minHeight="48dp" android:text="@string/jam_stop" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:id="@+id/searchPanel" android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1" android:paddingHorizontal="20dp"
+        android:paddingBottom="8dp" android:orientation="vertical" android:visibility="gone">
+        <code.name.monkey.retromusic.util.theme.GlassSearchInputLayout
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:id="@+id/searchInput" style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_marginTop="8dp" android:layout_marginBottom="8dp"
+            app:hintEnabled="false" app:boxCornerRadiusTopStart="24dp" app:boxCornerRadiusTopEnd="24dp"
+            app:boxCornerRadiusBottomStart="24dp" app:boxCornerRadiusBottomEnd="24dp"
+            app:startIconDrawable="@drawable/ic_search" app:endIconMode="clear_text">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/search" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="@string/jam_search_hint" android:minHeight="56dp"
+                android:paddingVertical="12dp" android:textSize="16sp" android:maxLength="200"
+                android:inputType="text" android:imeOptions="actionSearch" android:singleLine="true"
+                android:importantForAutofill="no" />
+        </code.name.monkey.retromusic.util.theme.GlassSearchInputLayout>
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/searchProgress" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:indeterminate="true" android:visibility="gone" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginTop="8dp">
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/searchStatus" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:layout_marginEnd="8dp" android:textAppearance="@style/TextViewBody2"
+                android:accessibilityLiveRegion="polite" android:visibility="gone" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/searchMore" style="@style/JamTextButton"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:minHeight="48dp" android:text="@string/jam_more" android:visibility="gone" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/searchResults" android:layout_width="match_parent" android:layout_height="0dp"
+            android:layout_weight="1" android:layout_marginTop="8dp" android:clipToPadding="false"
+            android:visibility="gone" />
+    </LinearLayout>
+</LinearLayout>

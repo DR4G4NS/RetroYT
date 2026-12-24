@@ -1,0 +1,11 @@
+<resources>
+    <style name="RetroLibraryFilter" parent="Widget.Material3.Chip.Filter">
+        <item name="chipStartPadding">4dp</item>
+        <item name="chipEndPadding">4dp</item>
+        <item name="textStartPadding">4dp</item>
+        <item name="textEndPadding">4dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipCornerRadius">18dp</item>
+        <item name="chipMinHeight">36dp</item>
+    </style>
+</resources>

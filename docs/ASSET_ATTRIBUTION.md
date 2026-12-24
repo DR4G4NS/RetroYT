@@ -1,0 +1,13 @@
+# Native code and asset attribution
+
+- Retro Music Player and its bundled appthemehelper module: GPLv3, preserving original file-level copyright notices. Phonograph ancestry and Karim Abou Zeid's credits remain in source.
+- LAME 3.100: The LAME Project, LGPL-2.0-or-later. Sources and license are in `app/src/main/cpp/lame`; bundled license in `app/src/main/assets/licenses/LAME-LGPL-2.txt`. Android JNI/build integration is maintained by this fork.
+- Shine: Gabriel Bouvigne, Pete Everett, Patrick Roberts and contributors, LGPL-2.0-or-later. Sources/license are in `app/src/main/cpp/shine`; local end-of-file/allocation fixes are documented in source and repository history. Bundled license in `app/src/main/assets/licenses/Shine-LGPL-2.txt`.
+- Launcher, splash and monochrome vectors restore the inherited Retro Music Player icon from the Liquid Glass reference commit `4377f66d5a5fc82a6a8dda625f7717f0aaa9e024`; original upstream attribution is retained.
+- Geometric fallback wallpaper and schematic player/widget previews: original artwork for this fork, GPL-3.0-or-later. `scripts/generate-demo-previews.py` regenerates the preview vectors without third-party media. Previews illustrate layout choices and are not device screenshots.
+- Inherited vector icons: existing upstream attribution to Material Design Icons and AOSP contributors is retained; a code license is not a trademark endorsement. [Material Design Icons repository and license](https://github.com/Templarian/MaterialDesign).
+- Bundled Manrope fonts (`app/src/main/res/font/manrope_*.ttf`), version 4.504: Copyright 2019 The Manrope Project Authors, as recorded in their embedded font metadata; SIL Open Font License 1.1. The font files are unmodified. The complete font license and copyright notice are included in `app/src/main/assets/licenses/Manrope-OFL.txt` and linked in the app's license screen.
+- MP4/JPEG test fixtures in `app/src/test/resources/streaming-downloads`: synthesized with FFmpeg from a solid frame and a sine wave; the directory README records generation commands. They contain no downloaded songs or album covers.
+- Inherited marketing screenshots, player/widget preview screenshots containing commercial artwork, contributor portrait files, launcher PNGs, store badge and city wallpaper were removed from the current tree. Contributor names and historical upstream roles remain credited, with a generic icon. Earlier Git commits still retain their historical copies.
+
+Remote music, lyrics, photos, album artwork and provider marks retain their owners' rights. Software dependency licenses do not grant a blanket license to redistribute those works or use them in promotion.

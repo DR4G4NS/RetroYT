@@ -1,0 +1,75 @@
+name: RetroYT · Android
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Instalar el SDK de Android
+        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358' 'cmake;3.22.1'
+      - name: Probar reproducción, biblioteca e interfaz
+        run: ./gradlew --max-workers=2 :app:testNormalDebugUnitTest
+      - name: Analizar recursos y código
+        run: ./gradlew --max-workers=2 lint
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: pruebas-retroyt
+          path: app/build/reports/
+          retention-days: 7
+  apk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Instalar el SDK de Android
+        run: sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'ndk;28.2.13676358' 'cmake;3.22.1'
+      - name: Compilar el APK optimizado de evaluación
+        run: ./gradlew --max-workers=2 :app:assembleNormalRelease
+      - uses: actions/upload-artifact@v7
+        with:
+          name: retroyt-candidate
+          path: app/build/outputs/apk/normal/release/app-normal-release.apk
+          if-no-files-found: error
+          retention-days: 7
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Reunir el código correspondiente a la distribución
+        run: python3 scripts/create-source-bundle.py
+      - uses: actions/upload-artifact@v7
+        with:
+          name: retroyt-sources
+          path: build/publication/RetroYT-corresponding-source.tar.gz
+          if-no-files-found: error
+          retention-days: 7

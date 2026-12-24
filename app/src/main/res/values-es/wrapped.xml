@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_next_page">Siguiente</string>
+    <string name="account_page_count">%1$d en esta página</string>
+    <string name="wrapped_yt">RetroYT Wrapped</string>
+    <string name="wrapped_local">Wrapped local</string>
+    <string name="wrapped_open">Ver mi año</string>
+    <string name="wrapped_play">Continuar historia</string>
+    <string name="wrapped_pause">Pausar historia</string>
+    <string name="wrapped_next">Siguiente tarjeta</string>
+    <string name="wrapped_back">Tarjeta anterior</string>
+    <string name="wrapped_again">Ver de nuevo</string>
+    <string name="wrapped_close">Cerrar Wrapped</string>
+    <string name="wrapped_share">Compartir tarjeta</string>
+    <string name="wrapped_share_error">No se pudo crear la tarjeta. Inténtalo de nuevo.</string>
+    <string name="wrapped_loading">Preparando tu música…</string>
+    <string name="wrapped_empty">Tu año empieza con una canción</string>
+    <string name="wrapped_empty_yt">Escucha algo en RetroYT y vuelve para ver tu historia.</string>
+    <string name="wrapped_empty_local">Escucha música local con el historial activado para empezar tu historia.</string>
+    <string name="wrapped_failed">No se pudo leer tu historial</string>
+    <string name="wrapped_intro">Así sonó tu año</string>
+    <string name="wrapped_partial">Del historial anterior solo se conserva la última escucha de cada canción.</string>
+    <string name="wrapped_intro_hint">Toca los lados o desliza para avanzar.</string>
+    <string name="wrapped_count">Reproducciones</string>
+    <string name="wrapped_songs">Canciones distintas</string>
+    <string name="wrapped_artists">Artistas</string>
+    <string name="wrapped_artist">Tu artista del año</string>
+    <string name="wrapped_song">Tu canción del año</string>
+    <string name="wrapped_pace">Tu mes más musical</string>
+    <string name="wrapped_run">Tu mejor racha · %1$s</string>
+    <string name="wrapped_year">%1$d</string>
+    <string name="wrapped_days">Días con música</string>
+    <string name="wrapped_hits">Tus canciones más escuchadas</string>
+    <string name="wrapped_people">Tus artistas más escuchados</string>
+    <string name="wrapped_summary">Tu año en una tarjeta</string>
+    <string name="wrapped_summary_counts">%1$s   /   %2$s   /   %3$s</string>
+    <string name="wrapped_position">%1$s · %2$d de %3$d</string>
+    <string name="wrapped_month_plays">%1$s · %2$s</string>
+    <string name="wrapped_in_year">%1$s  /  %2$d</string>
+    <string name="wrapped_ranking">%1$d. %2$s, %3$s</string>
+    <string name="wrapped_tied">En caso de empate se muestra primero lo más reciente.</string>
+    <string name="account_playlist_read_error">El formato de la playlist cambió. Vuelve a intentarlo.</string>
+    <string name="account_playlist_empty">No hay canciones disponibles en esta playlist</string>
+    <string name="jam_start_title">Escuchen juntos</string>
+    <string name="jam_invitation_hide">Ocultar invitación</string>
+    <string name="jam_invitation_paste">Pegar invitación</string>
+    <string name="jam_host_open">Abierta a invitados</string>
+    <string name="jam_host_closed">Invitaciones en pausa</string>
+    <string name="jam_queue_time">%1$s · %2$s</string>
+    <plurals name="wrapped_plays">
+        <item quantity="one">%s escucha</item>
+        <item quantity="many">%s escuchas</item>
+        <item quantity="other">%s escuchas</item>
+    </plurals>
+    <plurals name="wrapped_streak">
+        <item quantity="one">%s día seguido</item>
+        <item quantity="many">%s días seguidos</item>
+        <item quantity="other">%s días seguidos</item>
+    </plurals>
+    <plurals name="wrapped_track_count">
+        <item quantity="one">%s canción</item>
+        <item quantity="many">%s canciones</item>
+        <item quantity="other">%s canciones</item>
+    </plurals>
+    <plurals name="wrapped_day_count">
+        <item quantity="one">%s día</item>
+        <item quantity="many">%s días</item>
+        <item quantity="other">%s días</item>
+    </plurals>
+</resources>

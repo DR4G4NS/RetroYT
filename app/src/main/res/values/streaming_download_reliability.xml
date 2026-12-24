@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_download_resuming">Waiting to resume automatically…</string>
+    <string name="streaming_download_network_failed">Download interrupted. Check your connection and tap Retry.</string>
+    <string name="streaming_download_timeout_failed">The download took too long. Tap Retry to try again.</string>
+</resources>

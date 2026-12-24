@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="proposal_playlist_already_contains">These songs are already in “%1$s”.</string>
+    <string name="proposal_playlist_added_with_duplicates">%1$d added to “%2$s”; %3$d duplicates skipped.</string>
+</resources>

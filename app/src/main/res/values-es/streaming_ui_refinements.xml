@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_control_off_short">No</string>
+    <string name="streaming_shuffle_random_short">Azar</string>
+    <string name="streaming_shuffle_smart_short">Smart</string>
+    <string name="streaming_repeat_all_short">Todas</string>
+    <string name="streaming_repeat_one_short">Una</string>
+    <string name="streaming_playback_mode_summary">%1$s · %2$s</string>
+</resources>

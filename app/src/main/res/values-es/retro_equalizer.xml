@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_eq_enabled">Activar ecualizador</string>
+    <string name="retro_eq_frequency">%1$d Hz</string>
+    <string name="retro_eq_gain">%1$+d dB</string>
+    <string name="retro_eq_band">%1$s · %2$s</string>
+</resources>

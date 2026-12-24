@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="RetroEmptyIcon">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:layout_marginBottom">16dp</item>
+        <item name="android:importantForAccessibility">no</item>
+        <item name="srcCompat">@drawable/ic_music_note_off</item>
+        <item name="tint">?attr/colorOnSurfaceVariant</item>
+    </style>
+
+    <style name="RetroEmptyHeadingBase">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_gravity">center</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:textAppearance">@style/TextViewHeadline6</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+    </style>
+    <style name="RetroEmptyHeading" parent="RetroEmptyHeadingBase" />
+</resources>

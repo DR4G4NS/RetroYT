@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_lyrics_idle">Reproduce una canción para ver su letra</string>
+    <string name="retro_yt_lyrics_loading">Buscando la letra…</string>
+    <string name="retro_yt_lyrics_unavailable">La letra de esta canción aún no está disponible</string>
+    <string name="retro_yt_lyrics_instrumental">Instrumental · Sin letra</string>
+    <string name="retro_yt_lyrics_network">No se pudo cargar la letra. Revisa tu conexión.</string>
+    <string name="retro_yt_lyrics_service">Las letras no están disponibles por el momento</string>
+    <string name="retro_yt_lyrics_retry">Reintentar</string>
+    <string name="retro_yt_lyrics_synced_source">Letra sincronizada · LRCLIB · Toca una línea para avanzar</string>
+    <string name="retro_yt_lyrics_plain_source">Letra · LRCLIB</string>
+    <string name="retro_yt_lyrics_accessibility">Letra: %1$s</string>
+</resources>

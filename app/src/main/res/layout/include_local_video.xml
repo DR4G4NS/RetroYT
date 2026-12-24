@@ -1,0 +1,65 @@
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:visibility="gone">
+    <FrameLayout android:id="@+id/viewport" android:layout_width="0dp" android:layout_height="0dp"
+        android:layout_margin="14dp" android:background="@drawable/movie_viewport"
+        app:layout_constraintDimensionRatio="16:9"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/videoToolbar" app:layout_constraintBottom_toTopOf="@id/panel">
+        <View android:id="@+id/tapVideo" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:clickable="true" android:focusable="true" android:contentDescription="@string/retro_yt_player_fullscreen" />
+    </FrameLayout>
+    <code.name.monkey.retromusic.util.theme.GlassToolbar android:id="@+id/videoToolbar"
+        style="@style/Toolbar" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:minHeight="56dp" app:navigationIcon="@drawable/ic_keyboard_arrow_down"
+        app:title="@string/local_movie" app:titleTextAppearance="@style/RetroYtToolbarTitle"
+        app:titleCentered="true" app:navigationContentDescription="@string/streaming_close_player"
+        app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:id="@+id/panel" android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_marginStart="12dp" android:layout_marginEnd="12dp" android:layout_marginBottom="12dp"
+        android:orientation="vertical" android:background="@drawable/player_tools"
+        app:layout_constraintWidth_max="560dp" app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" app:layout_constraintBottom_toBottomOf="parent">
+        <LinearLayout android:id="@+id/surface" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:paddingStart="8dp" android:paddingEnd="8dp" android:paddingTop="10dp" android:paddingBottom="12dp"
+            android:gravity="center_horizontal" android:orientation="vertical">
+            <TextView android:id="@+id/videoTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:layout_marginStart="10dp" android:layout_marginEnd="10dp"
+                android:layout_marginTop="8dp" android:textAppearance="@style/RetroYtSectionTitle"
+                android:maxLines="2" android:ellipsize="end" />
+            <TextView android:id="@+id/videoDetails" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center" android:layout_marginTop="4dp" android:maxLines="1" android:ellipsize="end"
+                android:textAppearance="@style/TextViewBody2" android:textColor="?android:attr/textColorSecondary" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:gravity="center_vertical" android:orientation="horizontal"
+                android:layout_marginStart="6dp" android:layout_marginEnd="6dp">
+                <TextView android:id="@+id/videoElapsed" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:maxLines="1" android:textAppearance="@style/TextViewCaption" />
+                <com.google.android.material.slider.Slider android:id="@+id/videoSeek"
+                    android:layout_width="0dp" android:layout_height="48dp" android:layout_weight="1"
+                    android:contentDescription="@string/streaming_seek" android:valueFrom="0" android:valueTo="1"
+                    android:saveEnabled="false" app:labelBehavior="floating" app:trackHeight="5dp" />
+                <TextView android:id="@+id/videoDuration" android:layout_width="wrap_content"
+                    android:layout_height="wrap_content" android:maxLines="1" android:textAppearance="@style/TextViewCaption" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical">
+                <com.google.android.material.button.MaterialButton android:id="@+id/fit" style="@style/MovieAction"
+                    app:icon="@drawable/movie_zoom" app:iconSize="23dp" android:contentDescription="@string/movie_zoom" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/backTen" style="@style/MovieAction"
+                    app:icon="@drawable/movie_rewind" android:contentDescription="@string/movie_back_ten" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/videoPlay"
+                    style="@style/Widget.Material3.Button.Icon" android:layout_width="64dp" android:layout_height="64dp"
+                    android:padding="14dp" android:gravity="center" android:insetLeft="0dp" android:insetRight="0dp"
+                    android:insetTop="0dp" android:insetBottom="0dp" app:cornerRadius="32dp"
+                    app:icon="@drawable/ic_play_arrow" app:iconSize="36dp" app:iconGravity="textStart" app:iconPadding="0dp"
+                    android:contentDescription="@string/streaming_play" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/aheadTen" style="@style/MovieAction"
+                    app:icon="@drawable/movie_forward" android:contentDescription="@string/movie_ahead_ten" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/expand" style="@style/MovieAction"
+                    app:icon="@drawable/ic_fullscreen" android:contentDescription="@string/retro_yt_player_fullscreen" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

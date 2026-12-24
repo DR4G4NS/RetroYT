@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<code.name.monkey.retromusic.util.theme.GlassMaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="72dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:contentDescription="@string/streaming_open_player"
+    app:cardBackgroundColor="?attr/colorSurfaceVariant"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="4dp"
+    app:strokeWidth="0dp">
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="72dp"
+        android:paddingStart="12dp" android:paddingEnd="4dp">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/streamingMiniArtwork"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:importantForAccessibility="no" android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/StreamingArtworkShape"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:orientation="vertical" android:layout_marginStart="12dp" android:layout_marginEnd="4dp"
+            android:importantForAccessibility="noHideDescendants"
+            android:paddingTop="12dp" android:paddingBottom="12dp"
+            app:layout_constraintStart_toEndOf="@id/streamingMiniArtwork"
+            app:layout_constraintEnd_toStartOf="@id/streamingMiniPlay"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent">
+            <TextView android:id="@+id/streamingMiniTitle" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:maxLines="1" android:ellipsize="end"
+                android:textAppearance="@style/TextViewSubtitle2" />
+            <TextView android:id="@+id/streamingMiniArtist" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:maxLines="1" android:ellipsize="end"
+                android:textAppearance="@style/TextViewCaption" android:textColor="?android:attr/textColorSecondary" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@+id/streamingMiniPlay"
+            style="@style/StreamingControl" android:layout_width="48dp" android:layout_height="48dp"
+            android:insetLeft="3dp" android:insetRight="3dp" android:insetTop="3dp" android:insetBottom="3dp"
+            android:padding="8dp"
+            app:cornerRadius="24dp" app:backgroundTint="?attr/colorOnSurface" app:iconTint="?attr/colorSurface"
+            android:contentDescription="@string/streaming_play" app:icon="@drawable/ic_play_arrow"
+            app:layout_constraintEnd_toStartOf="@id/streamingMiniNext"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/streamingMiniNext"
+            style="@style/StreamingControl" android:layout_width="48dp" android:layout_height="48dp"
+            android:contentDescription="@string/action_next" app:icon="@drawable/ic_skip_next" app:iconTint="?attr/colorOnSurface"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent" />
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/streamingMiniProgress" android:layout_width="0dp" android:layout_height="2dp"
+            android:importantForAccessibility="no" android:max="1000"
+            app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</code.name.monkey.retromusic.util.theme.GlassMaterialCardView>

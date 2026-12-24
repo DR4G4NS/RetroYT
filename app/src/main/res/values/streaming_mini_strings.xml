@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_open_player">Open Retro YT player</string>
+    <string name="streaming_open_jam">Open Jam</string>
+    <string name="streaming_mini_description">%1$s. %2$s</string>
+    <string name="streaming_mini_playback_failed">Playback failed</string>
+    <string name="streaming_loading_audio">Loading audio…</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="metadata_artist_information">Información del artista</string>
+    <string name="metadata_type">Tipo: %1$s</string>
+    <string name="metadata_country">País: %1$s</string>
+    <string name="metadata_begin">Inicio: %1$s</string>
+    <string name="metadata_end">Fin: %1$s</string>
+    <string name="metadata_release_date">Primer lanzamiento: %1$s</string>
+    <string name="metadata_genres">Géneros: %1$s</string>
+    <string name="metadata_sources">Fuente: %1$s</string>
+    <string name="lastfm_optional_title">Last.fm · clave personal opcional</string>
+    <string name="lastfm_disabled">Sin configurar. MusicBrainz y los metadatos locales funcionan sin clave.</string>
+    <string name="lastfm_configured">Clave personal configurada. Toca para sustituirla o eliminarla.</string>
+    <string name="lastfm_key_description">Last.fm puede añadir biografías y estadísticas de escucha. Es opcional: introduce tu propia clave API, no tu contraseña ni el secreto API. La clave se cifra en este dispositivo y se excluye de los respaldos. Las consultas envían nombres de artistas y álbumes a Last.fm. Vuelve a abrir una pantalla de detalles después de cambiar la clave.</string>
+    <string name="lastfm_key_hint">Tu clave API de Last.fm</string>
+    <string name="lastfm_key_invalid">Introduce una clave API hexadecimal de 32 caracteres.</string>
+    <string name="lastfm_key_failed">No se pudo guardar o eliminar la clave. Inténtalo de nuevo.</string>
+    <string name="lastfm_key_remove">Eliminar clave</string>
+    <string name="metadata_loading">Cargando…</string>
+    <string name="privacy_title">Privacidad y servicios externos</string>
+    <string name="fork_independent">Fork independiente de Retro Music Player. El soporte y las descargas se mantienen en este repositorio de GitHub.</string>
+    <string name="github_releases">GitHub Releases</string>
+</resources>

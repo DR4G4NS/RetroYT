@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_downloads_load_failed">Could not load downloads. Tap Refresh to try again.</string>
+    <string name="streaming_local_videos_load_failed">Could not load local videos. Tap Refresh to try again.</string>
+    <string name="streaming_download_item_action">%1$s: %2$s</string>
+</resources>

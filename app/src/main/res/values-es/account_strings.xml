@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_title">Cuenta de Retro YT</string>
+    <string name="account_guest_title">Escuchando como invitado</string>
+    <string name="account_guest_description">Puedes escuchar sin iniciar sesión. La música que guardas en Retro permanece en este dispositivo.</string>
+    <string name="account_gmscore_title">ReVanced GmsCore</string>
+    <string name="account_gmscore_checking">Comprobando disponibilidad…</string>
+    <string name="account_gmscore_ready">Instalado y disponible</string>
+    <string name="account_gmscore_ready_version">Instalado · %1$s</string>
+    <string name="account_gmscore_missing">No instalado</string>
+    <string name="account_gmscore_disabled">Instalado, pero desactivado o suspendido</string>
+    <string name="account_gmscore_unavailable">Instalado · proveedor de cuentas no disponible</string>
+    <string name="account_gmscore_check_failed">No se pudo comprobar este dispositivo</string>
+    <string name="account_gmscore_explanation">GmsCore conecta YouTube y mantiene tus credenciales de Google.</string>
+    <string name="account_add_in_gmscore">Añadir cuenta en GmsCore</string>
+    <string name="account_enable_gmscore">Activar GmsCore</string>
+    <string name="account_get_gmscore">Obtener ReVanced GmsCore</string>
+    <string name="account_manage_gmscore">Gestionar GmsCore</string>
+    <string name="account_open_youtube_music">Abrir YouTube Music</string>
+    <string name="account_external_session">YouTube Music se abre por separado, con su propia sesión de cuenta.</string>
+    <string name="account_continue_guest">Continuar como invitado</string>
+    <string name="account_launch_failed">Este dispositivo no pudo abrir la aplicación o los ajustes de cuentas.</string>
+    <string name="account_connect_gmscore">Conectar con GmsCore</string>
+    <string name="account_reconnect_gmscore">Reconectar con GmsCore</string>
+    <string name="account_choose_description">Elige una cuenta de ReVanced GmsCore para consultar tu biblioteca de YouTube en Retro.</string>
+    <string name="account_connected_title">Conectado con GmsCore</string>
+    <string name="account_connected_description">Retro puede consultar tus listas de YouTube. Tu colección local permanece en este dispositivo.</string>
+    <string name="account_loading">Conectando con tu cuenta…</string>
+    <string name="account_refresh_library">Actualizar listas</string>
+    <string name="account_library_title">Tus listas de YouTube</string>
+    <string name="account_library_notice">Las listas guardadas son copias en el dispositivo.</string>
+    <string name="account_library_empty">YouTube no devolvió listas para esta cuenta.</string>
+    <string name="account_load_more">Cargar más listas</string>
+    <string name="account_disconnect">Desconectar de Retro</string>
+    <string name="account_close">Cerrar</string>
+    <string name="account_playlist_open">Abrir playlist</string>
+    <string name="account_open_playlist_accessibility">Opciones de la lista %1$s</string>
+    <string name="account_import_playlist">Guardar playlist en Retro YT</string>
+    <string name="account_import_empty">Esta lista no contiene canciones disponibles para importar.</string>
+    <string name="account_import_complete">Se guardaron %1$d canciones en «%2$s».</string>
+    <string name="account_import_complete_limited">Se importaron %1$d canciones a «%2$s» en Streaming. La importación es parcial; puedes abrir la lista completa en YouTube Music.</string>
+    <string name="account_import_failed">No se pudo guardar esta lista. Revisa el almacenamiento disponible o el límite de listas de tu biblioteca.</string>
+    <string name="account_error_cancelled">Se canceló el acceso a la cuenta. Puedes continuar como invitado.</string>
+    <string name="account_error_provider">GmsCore no pudo autorizar esta aplicación. Revisa sus ajustes de cuenta y vuelve a intentarlo.</string>
+    <string name="account_error_network">No se pudo conectar con el servicio de cuentas. Revisa la conexión y vuelve a intentarlo.</string>
+    <string name="account_error_access">YouTube rechazó el acceso a esta biblioteca. Puede deberse a permisos, límites del servicio o restricciones de red.</string>
+    <string name="account_error_expired">Tu sesión ha caducado. Conecta de nuevo para renovarla.</string>
+    <string name="account_error_response">YouTube devolvió una respuesta de biblioteca inesperada. Inténtalo más tarde.</string>
+    <plurals name="account_playlist_tracks">
+        <item quantity="one">%d canción</item>
+        <item quantity="other">%d canciones</item>
+    </plurals>
+</resources>

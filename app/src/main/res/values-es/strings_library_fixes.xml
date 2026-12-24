@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_status_complete">Completa · %1$d canciones guardadas</string>
+    <string name="import_status_partial">Parcial · %1$d canciones guardadas. Reanuda para terminar.</string>
+    <string name="import_status_failed">La importación falló. Se conservan tus copias guardadas.</string>
+    <string name="import_resume">Reanudar importación</string>
+    <string name="import_restart">Reiniciar en una copia nueva</string>
+</resources>

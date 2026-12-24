@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_control_off_short">Off</string>
+    <string name="streaming_shuffle_random_short">Random</string>
+    <string name="streaming_shuffle_smart_short">Smart</string>
+    <string name="streaming_repeat_all_short">All</string>
+    <string name="streaming_repeat_one_short">One</string>
+    <string name="streaming_playback_mode_summary">%1$s · %2$s</string>
+
+    <!-- Labels and a filled shape identify modes independently of artwork hue. -->
+    <style name="StreamingPlayerModeControl" parent="retro_yt_player_control">
+        <item name="iconGravity">textTop</item>
+        <item name="iconPadding">3dp</item>
+        <item name="iconSize">22dp</item>
+        <item name="cornerRadius">20dp</item>
+        <item name="android:paddingStart">3dp</item>
+        <item name="android:paddingEnd">3dp</item>
+        <item name="android:paddingTop">7dp</item>
+        <item name="android:paddingBottom">7dp</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:gravity">center</item>
+        <item name="android:maxLines">1</item>
+    </style>
+</resources>

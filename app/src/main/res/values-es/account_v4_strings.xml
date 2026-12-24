@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_account_open">Abrir</string>
+    <string name="account_liked_music">Música que me gusta</string>
+    <string name="account_import_progress">Guardadas %1$d canciones · %2$d páginas</string>
+    <string name="account_import_cancel">Pausar importación</string>
+    <string name="account_import_paused">Guardadas %1$d canciones en «%2$s». Selecciona Importar otra vez para continuar.</string>
+</resources>

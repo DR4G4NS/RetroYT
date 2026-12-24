@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_home_title">Home</string>
+    <string name="retro_yt_home_continue">Continue listening</string>
+    <string name="retro_yt_home_recent">Recently played</string>
+    <string name="retro_yt_home_discover">Explore</string>
+    <string name="retro_yt_home_discover_query">popular music</string>
+    <string name="retro_yt_home_account">Account</string>
+    <string name="retro_yt_home_account_library">Account library</string>
+    <string name="retro_yt_home_device_library">On this device</string>
+    <string name="retro_yt_home_liked_music">Liked music</string>
+    <string name="retro_yt_home_more">Load more</string>
+    <string name="retro_yt_home_previous_page">Previous</string>
+    <string name="retro_yt_home_loading_more">Loading…</string>
+    <string name="retro_yt_home_refresh">Refresh</string>
+    <string name="retro_yt_home_open_playlist">Open %1$s</string>
+    <string name="retro_yt_home_connect">Connect account</string>
+    <string name="retro_yt_home_account_empty">No playlists yet</string>
+    <string name="retro_yt_home_save_playlist">Save on device</string>
+    <string name="retro_yt_home_search">Search music</string>
+    <string name="retro_yt_home_page_error">Could not load more</string>
+    <string name="retro_yt_home_explore_empty">No music found</string>
+    <string name="retro_yt_home_quick_picks">Quick picks</string>
+    <string name="retro_yt_home_videos">Music videos for you</string>
+    <string name="retro_yt_home_albums">Albums for you</string>
+    <string name="retro_yt_home_browse_videos">Explore music videos</string>
+    <string name="retro_yt_home_browse_albums">Find albums again</string>
+    <string name="retro_yt_home_video_query">music video</string>
+    <string name="retro_yt_home_forgotten">Forgotten favorites</string>
+    <string name="retro_yt_home_random">Shuffle radio</string>
+    <string name="retro_yt_home_random_description">Your music and new discoveries</string>
+    <string name="retro_yt_home_random_empty">Discover music first to start your mix</string>
+    <string name="retro_yt_home_downloads">Downloads</string>
+    <string name="retro_yt_home_refresh_error">Some recommendations could not be updated. Try again.</string>
+    <string name="retro_yt_album_open">Open album %1$s by %2$s</string>
+    <string name="retro_yt_album_play">Play album</string>
+    <string name="retro_yt_album_save">Save to library</string>
+    <string name="retro_yt_album_saved">Album saved in your playlists</string>
+    <string name="retro_yt_album_add_queue">Add album to queue</string>
+    <string name="retro_yt_album_selected_track">Select a song to start from that track</string>
+    <string name="retro_yt_album_loading">Loading album tracks…</string>
+    <string name="retro_yt_album_load_error">Could not load this album</string>
+    <string name="retro_yt_album_retry_message">Check your connection and try again.</string>
+    <string name="retro_yt_album_truncated">This collection is larger than the album limit. Only the first tracks are loaded.</string>
+    <plurals name="retro_yt_home_loaded_song_count">
+        <item quantity="one">%1$d / %2$d song</item>
+        <item quantity="other">%1$d / %2$d songs</item>
+    </plurals>
+    <plurals name="retro_yt_home_saved_count">
+        <item quantity="one">%1$d song saved</item>
+        <item quantity="other">%1$d songs saved</item>
+    </plurals>
+</resources>

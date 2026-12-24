@@ -1,0 +1,13 @@
+# Optional music metadata
+
+Local music playback, lists and embedded/folder/MediaStore artwork do not require an API key. MusicBrainz supplies optional artist facts and release-group information; Cover Art Archive supplies an album-detail artwork fallback only after local artwork fails. Both services are consulted without account credentials. Their availability and coverage are not guaranteed.
+
+MusicBrainz requests are serialized and spaced at least one second apart. Matches must have a high search score and matching artist/title names; ambiguous or missing matches leave the optional section empty. Network requests have a 15-second limit and a 1 MiB response limit. Retry-After on HTTP 429/503 is honored with a cooldown; Last.fm error 29 also pauses requests. Cached metadata lasts at most 24 hours; provider Cache-Control can shorten its lifetime or prohibit caching. A cached result up to seven days old can be shown when the network is disabled or a provider fails only when explicit expiry/revalidation instructions do not prohibit that fallback. Empty matches are cached for at most 30 minutes. Storage is bounded to 128 metadata entries. Coroutine cancellation cancels the underlying HTTP request.
+
+Last.fm has no bundled key. Configuring a personal API key under Settings → Images opts into its artist/album requests and extra biographies/statistics. This is metadata access, not account login or scrobbling. The provider is not called when there is no valid-format key. A provider error never fabricates statistics or affects playback. The API key is encrypted with AES-256-GCM and a non-exportable Android Keystore key in noBackupFilesDir; app backup/export does not include that directory. It is neither a preference value nor saved dialog state, and it is never written into filenames or diagnostics. Cached Last.fm data is namespaced by a hash of the key and is not used after key removal. This protects local storage; it does not guarantee secrecy on a compromised device.
+
+The Images download policy controls new remote metadata and cover lookups. Reopening a detail screen applies a new key. No key prompt appears merely because an artist is unknown. The optional personal key is not an invitation to bypass Last.fm usage limits.
+
+MusicBrainz does not supply equivalent Last.fm biographies or listening statistics. Existing artist images use Deezer separately; removing Last.fm does not remove that provider. The YouTube/GmsCore account flow is also separate.
+
+References: [MusicBrainz API and limits](https://musicbrainz.org/doc/MusicBrainz_API), [Cover Art Archive](https://musicbrainz.org/doc/Cover_Art_Archive/API), [Last.fm artist.getInfo](https://www.last.fm/api/show/artist.getInfo), [Last.fm terms](https://www.last.fm/api/tos).

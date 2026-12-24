@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jam_playback_buffering">Loading audio</string>
+    <string name="jam_playback_playing">Playing</string>
+    <string name="jam_playback_paused">Paused</string>
+    <string name="jam_position_updated">Playback position updated</string>
+    <string name="streaming_local_videos_manage_access">Manage video access</string>
+</resources>

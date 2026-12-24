@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+*.bat text eol=crlf
+*.jar binary
+
+# Preserve upstream license/NOTICE text verbatim, including its whitespace.
+app/src/main/assets/licenses/*.txt -text -whitespace
+app/src/main/assets/dependency-notices/*.txt -text -whitespace

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_shuffle_off">Aleatorio apagado</string>
+    <string name="retro_yt_shuffle_random">Aleatorio</string>
+    <string name="retro_yt_shuffle_smart">Aleatorio inteligente</string>
+    <string name="retro_yt_shuffle_mode_label">Aleatorio: %1$s</string>
+</resources>

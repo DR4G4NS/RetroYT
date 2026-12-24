@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_saved_on_device">Saved on this device</string>
+    <string name="retro_yt_removed_on_device">Removed from favorites on this device</string>
+    <string name="retro_yt_play_again">Play again</string>
+    <string name="retro_yt_video_play_now">Play video now · keep queue</string>
+    <string name="retro_yt_filter_videos">Videos</string>
+    <string name="retro_yt_source_summary">Explore the code, improvements and contributions to RetroYT</string>
+    <string name="retro_yt_releases_summary">Download the latest version and read release notes</string>
+    <string name="retro_yt_source_title">Source code</string>
+    <string name="retro_yt_releases_title">Updates and downloads</string>
+    <string name="retro_yt_help_title">RetroYT guide</string>
+    <string name="retro_yt_help_summary">Installation, features and frequently asked questions</string>
+    <string name="retro_yt_report_summary">Report an issue or suggest an improvement to RetroYT</string>
+</resources>

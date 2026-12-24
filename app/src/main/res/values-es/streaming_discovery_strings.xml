@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_listen_again">Vuelve a escuchar</string>
+    <string name="streaming_view_all">Ver todo</string>
+    <string name="streaming_browse_music">Buscar música</string>
+    <string name="streaming_edit_search">Editar búsqueda</string>
+    <string name="streaming_create">Crear</string>
+    <string name="streaming_options">Opciones</string>
+    <string name="streaming_clear_short">Borrar</string>
+    <string name="streaming_playing_track">Reproduciendo: %1$s de %2$s</string>
+    <string name="streaming_favorites_empty_title">Guarda las canciones que te gustan</string>
+    <string name="streaming_history_empty_title">Empieza tu historial de escucha</string>
+    <string name="streaming_playlists_empty_title">Crea tu primera playlist</string>
+    <string name="streaming_playlist_empty_title">Añade música a esta playlist</string>
+    <string name="streaming_playlists_empty_action">Crea una playlist y añade canciones desde su menú de opciones.</string>
+    <plurals name="streaming_discovery_song_count">
+        <item quantity="one">%1$d canción</item>
+        <item quantity="other">%1$d canciones</item>
+    </plurals>
+    <plurals name="streaming_discovery_playlist_count">
+        <item quantity="one">%1$d playlist</item>
+        <item quantity="other">%1$d playlists</item>
+    </plurals>
+</resources>

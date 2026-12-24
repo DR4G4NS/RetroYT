@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_title">Retro YT account</string>
+    <string name="account_guest_title">Listening as a guest</string>
+    <string name="account_guest_description">Streaming works without signing in. Your saved music in Retro stays on this device.</string>
+    <string name="account_gmscore_title">ReVanced GmsCore</string>
+    <string name="account_gmscore_checking">Checking availability…</string>
+    <string name="account_gmscore_ready">Installed and available</string>
+    <string name="account_gmscore_ready_version">Installed · %1$s</string>
+    <string name="account_gmscore_missing">Not installed</string>
+    <string name="account_gmscore_disabled">Installed, but disabled or suspended</string>
+    <string name="account_gmscore_unavailable">Installed · account provider is unavailable</string>
+    <string name="account_gmscore_check_failed">Could not check this device</string>
+    <string name="account_gmscore_explanation">GmsCore connects YouTube and keeps your Google credentials.</string>
+    <string name="account_add_in_gmscore">Add account in GmsCore</string>
+    <string name="account_enable_gmscore">Enable GmsCore</string>
+    <string name="account_get_gmscore">Get ReVanced GmsCore</string>
+    <string name="account_manage_gmscore">Manage GmsCore</string>
+    <string name="account_open_youtube_music">Open YouTube Music</string>
+    <string name="account_external_session">YouTube Music opens separately, using its own account session.</string>
+    <string name="account_continue_guest">Continue as guest</string>
+    <string name="account_launch_failed">This device could not open the selected app or account settings.</string>
+    <string name="account_connect_gmscore">Connect with GmsCore</string>
+    <string name="account_reconnect_gmscore">Reconnect with GmsCore</string>
+    <string name="account_choose_description">Choose a ReVanced GmsCore account to view your YouTube playlists in Retro.</string>
+    <string name="account_connected_title">Connected with GmsCore</string>
+    <string name="account_connected_description">Retro can read your YouTube playlists. Your local collection remains on this device.</string>
+    <string name="account_loading">Connecting to your account…</string>
+    <string name="account_refresh_library">Refresh playlists</string>
+    <string name="account_library_title">Your YouTube playlists</string>
+    <string name="account_library_notice">Saved lists are device copies.</string>
+    <string name="account_library_empty">YouTube returned no playlists for this account.</string>
+    <string name="account_load_more">Load more playlists</string>
+    <string name="account_disconnect">Disconnect from Retro</string>
+    <string name="account_close">Close</string>
+    <string name="account_playlist_open">Open playlist</string>
+    <string name="account_open_playlist_accessibility">Options for playlist %1$s</string>
+    <string name="account_import_playlist">Save playlist in Retro YT</string>
+    <string name="account_import_empty">This playlist has no available tracks to import.</string>
+    <string name="account_import_complete">Saved %1$d tracks in “%2$s”.</string>
+    <string name="account_import_complete_limited">Imported %1$d tracks into “%2$s” in Streaming. This is a partial import; open the full playlist in YouTube Music.</string>
+    <string name="account_import_failed">Could not save this playlist. Check available storage or your playlist library limit.</string>
+    <string name="account_error_cancelled">Account access was cancelled. You can continue as a guest.</string>
+    <string name="account_error_provider">GmsCore could not authorize this app. Check its account settings and try again.</string>
+    <string name="account_error_network">Could not reach the account service. Check your connection and retry.</string>
+    <string name="account_error_access">YouTube declined access to this library. Account permissions, service limits or network restrictions may apply.</string>
+    <string name="account_error_expired">Your account session expired. Connect again to refresh it.</string>
+    <string name="account_error_response">YouTube returned an unexpected library response. Try again later.</string>
+    <plurals name="account_playlist_tracks">
+        <item quantity="one">%d track</item>
+        <item quantity="other">%d tracks</item>
+    </plurals>
+</resources>

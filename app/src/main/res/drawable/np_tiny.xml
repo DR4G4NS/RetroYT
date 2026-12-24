@@ -1,0 +1,23 @@
+<!-- Original schematic illustration for RetroYT. GPL-3.0-or-later. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp" android:height="220dp" android:viewportWidth="120" android:viewportHeight="220">
+    <path android:fillColor="#132039" android:pathData="M0,0h120v220h-120z" />
+    <path android:fillColor="#E7F3F1" android:pathData="M12,10h30v2h-30z" />
+    <path android:fillColor="#35657A" android:pathData="M10,30h16v16h-16z" />
+    <path android:fillColor="#E7F3F1" android:pathData="M34,34h64v3h-64z" />
+    <path android:fillColor="#35657A" android:pathData="M10,54h16v16h-16z" />
+    <path android:fillColor="#E7F3F1" android:pathData="M34,58h64v3h-64z" />
+    <path android:fillColor="#35657A" android:pathData="M10,78h16v16h-16z" />
+    <path android:fillColor="#E7F3F1" android:pathData="M34,82h64v3h-64z" />
+    <path android:fillColor="#35657A" android:pathData="M10,102h16v16h-16z" />
+    <path android:fillColor="#E7F3F1" android:pathData="M34,106h64v3h-64z" />
+    <path android:fillColor="#35657A" android:pathData="M10,145h38v38h-38z" />
+    <path android:fillColor="#72DFBE" android:pathData="M16.333333333333336,164.0a12.666666666666666,12.666666666666666 0,1 0,25.333333333333332 0a12.666666666666666,12.666666666666666 0,1 0,-25.333333333333332 0" />
+    <path android:fillColor="#35657A" android:pathData="M22.666666666666668,164.0a6.333333333333333,6.333333333333333 0,1 0,12.666666666666666 0a6.333333333333333,6.333333333333333 0,1 0,-12.666666666666666 0" />
+    <path android:fillColor="#35657A" android:pathData="M12,179h96v2h-96z" />
+    <path android:fillColor="#72DFBE" android:pathData="M12,179h48v2h-48z" />
+    <path android:fillColor="#72DFBE" android:pathData="M50,199a10,10 0,1 0,20 0a10,10 0,1 0,-20 0" />
+    <path android:fillColor="#E7F3F1" android:pathData="M26,196h3v6h-3z" />
+    <path android:fillColor="#E7F3F1" android:pathData="M91,196h3v6h-3z" />
+    <path android:fillColor="#132039" android:pathData="M57,194L64,199L57,204Z" />
+</vector>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:minHeight="72dp" android:paddingVertical="8dp">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/queueArtwork" android:layout_width="48dp" android:layout_height="48dp"
+        android:layout_marginStart="4dp" android:layout_marginEnd="12dp" android:scaleType="centerCrop" android:importantForAccessibility="no" />
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+        android:orientation="vertical" android:layout_marginEnd="8dp">
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/queueTrackTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textAppearance="@style/TextViewSubtitle1" android:maxLines="2" android:ellipsize="end" />
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/queueArtist" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textAppearance="@style/TextViewBody2" android:maxLines="1" android:ellipsize="end"
+            android:textColor="?android:attr/textColorSecondary" />
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/queueAddedBy" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textAppearance="@style/TextViewCaption" android:maxLines="1" android:ellipsize="end"
+            android:textColor="?android:attr/textColorSecondary" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageButton
+        android:id="@+id/queueOptions" android:layout_width="48dp" android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_more_vert"
+        android:tint="?attr/colorControlNormal" android:contentDescription="@string/jam_queue_actions" />
+</LinearLayout>

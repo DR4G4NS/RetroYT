@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="104dp" android:layout_height="wrap_content"
+    android:orientation="vertical" android:gravity="center_horizontal"
+    android:paddingHorizontal="4dp" android:paddingVertical="8dp"
+    android:background="?attr/selectableItemBackgroundBorderless"
+    android:importantForAccessibility="yes" android:focusable="true">
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/memberAvatar" android:layout_width="56dp" android:layout_height="56dp"
+        android:importantForAccessibility="no" android:scaleType="centerCrop" />
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/memberName" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:gravity="center"
+        android:maxLines="2" android:ellipsize="end" android:importantForAccessibility="no"
+        android:textAppearance="@style/TextViewBody2" />
+    <com.google.android.material.textview.MaterialTextView
+        android:id="@+id/memberRole" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:maxLines="2" android:ellipsize="end"
+        android:importantForAccessibility="no" android:text="@string/jam_host_member"
+        android:textAppearance="@style/TextViewCaption" android:textColor="?android:attr/textColorSecondary" />
+</LinearLayout>

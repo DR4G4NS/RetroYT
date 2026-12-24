@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_account_connected_sync">Favorites update YouTube likes. Saved playlists are device copies.</string>
+    <string name="streaming_account_sync_pending">%1$d changes pending</string>
+    <string name="streaming_account_sync_failed">%1$d changes failed · Retry</string>
+    <string name="streaming_account_auto_sync">Sync favorites automatically</string>
+    <string name="streaming_account_sync_manual">Automatic sync paused</string>
+    <string name="streaming_account_sync_current">No pending changes</string>
+    <string name="streaming_account_switch">Switch account</string>
+    <string name="streaming_account_discard_pending">Discard pending changes</string>
+    <string name="streaming_account_discard_description">Keep device favorites without sending these changes to YouTube.</string>
+    <string name="streaming_account_change_failed">Could not save the change. Try again.</string>
+    <string name="streaming_account_sync_retry">Sync favorites</string>
+    <string name="streaming_favorite_pending">Saved in Retro YT. Waiting to sync with YouTube.</string>
+    <string name="streaming_favorite_sync_failed">Saved in Retro YT. YouTube sync failed; retry in account settings.</string>
+    <string name="streaming_favorite_synced">Favorite synchronized with YouTube</string>
+</resources>

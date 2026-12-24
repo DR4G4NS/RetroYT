@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pref_header_general">Tema</string>
+    <string name="pref_title_general_theme">Tema de la aplicación</string>
+    <string name="pref_title_custom_font">Usar la fuente Manrope</string>
+    <string name="pref_title_desaturated_color">Color desaturado</string>
+    <string name="pref_summary_desaturated_color">Reduce la intensidad de los colores en el modo oscuro.</string>
+    <string name="pref_title_colored_app">Color adaptativo</string>
+    <string name="pref_summary_colored_app">Usa los colores de la portada en el fondo y los controles de RetroYT y los reproductores locales compatibles.</string>
+    <string name="pref_title_app_shortcuts">Accesos directos con color</string>
+    <string name="pref_summary_colored_app_shortcuts">Usa el color de acento en los accesos directos. Activa esta opción de nuevo después de cambiar el color.</string>
+</resources>

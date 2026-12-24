@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_player_artwork">Portada</string>
+    <string name="retro_yt_player_lyrics">Letras</string>
+    <string name="retro_yt_player_quality_auto">Auto</string>
+    <string name="retro_yt_player_quality_maximum">Máx</string>
+    <string name="retro_yt_player_quality_high">Alta</string>
+    <string name="retro_yt_player_quality_saver">Ahorro</string>
+    <string name="retro_yt_player_queue_feed_loading">Cargando las siguientes canciones…</string>
+    <string name="retro_yt_player_queue_feed_failed">No se pudieron cargar las siguientes canciones. Reinténtalo.</string>
+    <string name="retro_yt_player_queue_feed_changed">La playlist cambió. Ábrela de nuevo para continuar.</string>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_queue_now">Ahora</string>
+    <string name="streaming_queue_next">A continuación</string>
+    <string name="streaming_queue_history">Historial</string>
+    <string name="streaming_queue_removed">Se quitó %1$s de la cola</string>
+</resources>

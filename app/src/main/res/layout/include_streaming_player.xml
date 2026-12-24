@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<code.name.monkey.retromusic.util.theme.GlassMaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:cardCornerRadius="24dp"
+    app:cardElevation="0dp"
+    app:strokeColor="?attr/colorOutline"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/artwork"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:importantForAccessibility="no"
+                android:scaleType="centerCrop"
+                app:shapeAppearanceOverlay="@style/StreamingArtworkShape"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textAppearance="@style/TextViewSubtitle1"
+                app:layout_constraintStart_toEndOf="@id/artwork"
+                app:layout_constraintEnd_toStartOf="@id/stop"
+                app:layout_constraintTop_toTopOf="@id/artwork" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/artist"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textAppearance="@style/TextViewBody2"
+                android:textColor="?android:attr/textColorSecondary"
+                app:layout_constraintStart_toEndOf="@id/artwork"
+                app:layout_constraintEnd_toStartOf="@id/stop"
+                app:layout_constraintTop_toBottomOf="@id/title" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/stop"
+                style="@style/StreamingControl"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/streaming_stop"
+                app:icon="@drawable/ic_close"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@id/artwork" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:id="@+id/playbackStatus"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:visibility="gone"
+            android:orientation="horizontal">
+
+            <com.google.android.material.progressindicator.CircularProgressIndicator
+                android:id="@+id/buffering"
+                android:layout_width="24dp"
+                android:layout_height="24dp"
+                android:indeterminate="true"
+                app:indicatorSize="20dp"
+                app:trackThickness="2dp" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/status"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:paddingStart="8dp"
+                android:paddingEnd="8dp"
+                android:accessibilityLiveRegion="polite"
+                android:textAppearance="@style/TextViewBody2" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/retry"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:contentDescription="@string/streaming_playback_retry"
+                android:text="@string/streaming_retry"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <com.google.android.material.slider.Slider
+            android:id="@+id/seek"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/streaming_seek"
+            android:enabled="false"
+            android:value="0.0"
+            android:valueFrom="0.0"
+            android:valueTo="1.0"
+            app:labelBehavior="gone" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/elapsed"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/streaming_duration_unknown"
+                android:textAppearance="@style/TextViewCaption" />
+
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/duration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/streaming_duration_unknown"
+                android:textAppearance="@style/TextViewCaption" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/previous"
+                style="@style/StreamingControl"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/streaming_previous"
+                app:icon="@drawable/ic_skip_previous" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/playPause"
+                style="@style/Widget.Material3.Button.Icon"
+                android:layout_width="64dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="12dp"
+                android:contentDescription="@string/streaming_play"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"
+                android:minWidth="64dp"
+                app:cornerRadius="24dp"
+                app:icon="@drawable/ic_play_arrow"
+                app:iconTint="?attr/colorOnPrimary"
+                app:iconGravity="textStart"
+                app:iconPadding="0dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/next"
+                style="@style/StreamingControl"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/streaming_next"
+                app:icon="@drawable/ic_skip_next" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/queue"
+                style="@style/StreamingControl"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="12dp"
+                android:contentDescription="@string/streaming_queue"
+                app:icon="@drawable/ic_queue_music" />
+        </LinearLayout>
+    </LinearLayout>
+</code.name.monkey.retromusic.util.theme.GlassMaterialCardView>

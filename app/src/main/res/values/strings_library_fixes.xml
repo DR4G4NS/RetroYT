@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="import_status_complete">Complete · %1$d tracks saved</string>
+    <string name="import_status_partial">Partial · %1$d tracks saved. Resume to finish.</string>
+    <string name="import_status_failed">Import failed. Your saved copies are preserved.</string>
+    <string name="import_resume">Resume import</string>
+    <string name="import_restart">Restart as a new copy</string>
+</resources>

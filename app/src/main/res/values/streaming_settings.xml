@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_settings_title">RetroYT</string>
+    <string name="streaming_settings_summary">Account, quality, data use and downloads</string>
+    <string name="streaming_settings_playback">Playback and data</string>
+    <string name="streaming_settings_library">Library and downloads</string>
+    <string name="streaming_settings_mobile_quality">Automatic quality on metered networks</string>
+    <string name="streaming_settings_data_saver">Always save data</string>
+    <string name="streaming_settings_data_saver_summary">Use the lowest suitable audio and video on every network. Android Data Saver is also respected.</string>
+    <string name="streaming_settings_quality_info">Original source quality</string>
+    <string name="streaming_settings_quality_info_summary">Automatic uses the best source on unmetered Wi-Fi and your selected quality on mobile data. Maximum selects the best original source available; conversion to 320 kbps cannot improve its original quality.</string>
+    <string name="streaming_settings_clear_cache">Clear playback cache</string>
+    <string name="streaming_settings_clear_cache_summary">Free space used by buffered songs and videos. Your downloads, favorites and playlists are kept.</string>
+    <string name="streaming_cache_cleared">RetroYT playback cache cleared</string>
+    <string name="streaming_cache_clear_failed">Could not clear all playback cache. Try again.</string>
+    <string name="streaming_settings_account_summary">Connect YouTube and sync your likes and library</string>
+    <string name="streaming_settings_wifi_downloads">Download on unmetered Wi-Fi only</string>
+    <string name="streaming_settings_wifi_downloads_summary">Queued downloads wait for an unmetered network to avoid mobile data charges.</string>
+    <string name="streaming_settings_mp3_engine">MP3 conversion</string>
+    <string name="streaming_settings_mp3_fidelity">Higher fidelity</string>
+    <string name="streaming_settings_mp3_fast">Faster</string>
+    <string name="streaming_settings_mp3_engine_summary">Choose fidelity or speed for new MP3 downloads.</string>
+    <string name="streaming_settings_mp3_fidelity_summary">Preserves more musical detail. Applies to new MP3 downloads.</string>
+    <string name="streaming_settings_mp3_fast_summary">Converts faster but may sound less accurate. Uses higher fidelity if the audio is not compatible.</string>
+    <string name="streaming_settings_startup">Start in RetroYT</string>
+    <string name="streaming_settings_startup_summary">Open RetroYT when you launch the app.</string>
+    <string name="liquid_glass_theme_name">Liquid Glass</string>
+    <string-array name="retro_yt_quality_titles">
+        <item>@string/streaming_quality_auto</item><item>@string/streaming_quality_maximum</item>
+        <item>@string/streaming_quality_high</item><item>@string/streaming_quality_saver</item>
+    </string-array>
+    <string-array name="retro_yt_quality_values"><item>AUTO</item><item>MAXIMUM</item><item>HIGH</item><item>DATA_SAVER</item></string-array>
+    <string-array name="retro_yt_mobile_quality_titles">
+        <item>@string/streaming_quality_saver</item><item>@string/streaming_quality_high</item><item>@string/streaming_quality_maximum</item>
+    </string-array>
+    <string-array name="retro_yt_mobile_quality_values"><item>DATA_SAVER</item><item>HIGH</item><item>MAXIMUM</item></string-array>
+    <string-array name="retro_yt_mp3_engine_titles"><item>@string/streaming_settings_mp3_fidelity</item><item>@string/streaming_settings_mp3_fast</item></string-array>
+    <string-array name="retro_yt_mp3_engine_values"><item>FIDELITY</item><item>FAST</item></string-array>
+</resources>

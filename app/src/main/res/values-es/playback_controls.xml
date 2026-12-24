@@ -1,0 +1,27 @@
+<resources>
+    <string name="clarity_less">Reducir la transparencia un punto</string>
+    <string name="clarity_more">Aumentar la transparencia un punto</string>
+    <string name="local_movie">Video local</string>
+    <string name="local_movie_error">No se pudo reproducir el video</string>
+    <string name="movie_back_ten">Retroceder 10 segundos</string>
+    <string name="movie_ahead_ten">Avanzar 10 segundos</string>
+    <string name="movie_fit">Ajustar a la pantalla</string>
+    <string name="movie_zoom">Llenar pantalla</string>
+    <string name="movie_show_controls">Mostrar u ocultar controles</string>
+    <string name="movie_resolution">%1$d × %2$d</string>
+    <string name="downloads_find">Buscar en descargas</string>
+    <string name="videos_find">Buscar videos locales</string>
+    <string name="downloads_no_match">Sin resultados. Prueba con otro título o artista.</string>
+    <string name="downloads_filter_all">Todo</string>
+    <string name="downloads_filter_audio">Audio</string>
+    <string name="downloads_filter_video">Video</string>
+    <string name="downloads_filter_active">En curso</string>
+    <string name="downloads_filter_issues">Con errores</string>
+    <string name="downloads_counts">%1$d de %2$d</string>
+    <string name="downloads_active">%1$d en curso</string>
+    <string name="downloads_empty_title">Tus descargas</string>
+    <string name="videos_empty_title">Videos del dispositivo</string>
+    <string name="downloads_reset">Quitar filtros</string>
+    <string name="downloads_cancel_title">¿Cancelar esta descarga?</string>
+    <string name="downloads_continue">Seguir descargando</string>
+</resources>

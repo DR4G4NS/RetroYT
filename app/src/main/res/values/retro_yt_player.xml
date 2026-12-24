@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_player_artwork">Artwork</string>
+    <string name="retro_yt_player_lyrics">Lyrics</string>
+    <string name="retro_yt_player_quality_auto">Auto</string>
+    <string name="retro_yt_player_quality_maximum">Max</string>
+    <string name="retro_yt_player_quality_high">High</string>
+    <string name="retro_yt_player_quality_saver">Save</string>
+    <string name="retro_yt_player_queue_feed_loading">Loading the next songs…</string>
+    <string name="retro_yt_player_queue_feed_failed">Could not load the next songs. Try again.</string>
+    <string name="retro_yt_player_queue_feed_changed">The playlist changed. Open it again to continue.</string>
+    <style name="retro_yt_player_control" parent="StreamingControl">
+        <item name="iconTint">?attr/colorOnSurface</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+    </style>
+    <style name="retro_yt_player_action" parent="retro_yt_player_control">
+        <item name="android:layout_marginStart">4dp</item>
+        <item name="android:layout_marginEnd">4dp</item>
+        <item name="android:padding">8dp</item>
+    </style>
+</resources>

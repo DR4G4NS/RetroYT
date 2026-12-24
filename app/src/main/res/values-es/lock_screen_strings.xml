@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_screen_swipe_up">Desliza hacia arriba o toca para desbloquear</string>
+    <string name="lock_screen_authenticating">Completa el desbloqueo del teléfono</string>
+    <string name="lock_screen_album_cover">Portada del álbum</string>
+</resources>

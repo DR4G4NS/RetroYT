@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="metadata_artist_information">Artist information</string>
+    <string name="metadata_type">Type: %1$s</string>
+    <string name="metadata_country">Country: %1$s</string>
+    <string name="metadata_begin">Started: %1$s</string>
+    <string name="metadata_end">Ended: %1$s</string>
+    <string name="metadata_release_date">First release: %1$s</string>
+    <string name="metadata_genres">Genres: %1$s</string>
+    <string name="metadata_sources">Source: %1$s</string>
+    <string name="lastfm_optional_title">Last.fm · optional personal key</string>
+    <string name="lastfm_disabled">Not configured. MusicBrainz and local metadata work without a key.</string>
+    <string name="lastfm_configured">Personal key configured. Tap to replace or remove.</string>
+    <string name="lastfm_key_description">Last.fm can add biographies and listening statistics. This is optional: enter your own API key, not your password or API secret. The key is encrypted on this device and excluded from backups. Requests send artist and album names to Last.fm. Reopen a detail screen after changing the key.</string>
+    <string name="lastfm_key_hint">Your Last.fm API key</string>
+    <string name="lastfm_key_invalid">Enter a 32-character hexadecimal API key.</string>
+    <string name="lastfm_key_failed">Could not save or remove the key. Please try again.</string>
+    <string name="lastfm_key_remove">Remove key</string>
+    <string name="metadata_loading">Loading…</string>
+    <string name="privacy_title">Privacy and external services</string>
+    <string name="fork_independent">Independent fork of Retro Music Player. Support and downloads are maintained in this GitHub repository.</string>
+    <string name="github_releases">GitHub Releases</string>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="lock_screen_swipe_up">Swipe up or tap to unlock</string>
+    <string name="lock_screen_authenticating">Complete your device unlock</string>
+    <string name="lock_screen_album_cover">Album cover</string>
+</resources>

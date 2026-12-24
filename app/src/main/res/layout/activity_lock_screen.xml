@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<code.name.monkey.retromusic.views.SwipeUnlockLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/md_black_1000">
+
+    <androidx.appcompat.widget.AppCompatImageView
+        android:id="@+id/iv_blurred_album_art"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:importantForAccessibility="no"
+        android:scaleType="centerCrop" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#B3000000"
+        android:importantForAccessibility="no" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/lock_screen_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <code.name.monkey.retromusic.util.theme.GlassMaterialCardView
+            android:id="@+id/albumCoverContainer"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="24dp"
+            android:layout_marginBottom="16dp"
+            android:transitionName="@string/transition_album_art"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp"
+            app:layout_constraintBottom_toTopOf="@id/playback_controls_fragment"
+            app:layout_constraintDimensionRatio="1:1"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <androidx.appcompat.widget.AppCompatImageView
+                android:id="@+id/image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="@string/lock_screen_album_cover"
+                android:scaleType="centerCrop"
+                tools:srcCompat="@tools:sample/backgrounds/scenic[0]" />
+        </code.name.monkey.retromusic.util.theme.GlassMaterialCardView>
+
+        <androidx.fragment.app.FragmentContainerView
+            android:id="@+id/playback_controls_fragment"
+            android:name="code.name.monkey.retromusic.fragments.player.lockscreen.LockScreenControlsFragment"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            app:layout_constraintBottom_toTopOf="@id/slide"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            tools:layout="@layout/fragment_lock_screen_playback_controls" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/slide"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginBottom="8dp"
+            android:minHeight="56dp"
+            android:text="@string/lock_screen_swipe_up"
+            android:textAllCaps="false"
+            android:textColor="@color/md_white_1000"
+            app:icon="@drawable/ic_keyboard_arrow_up"
+            app:iconGravity="textStart"
+            app:iconTint="@color/md_white_1000"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</code.name.monkey.retromusic.views.SwipeUnlockLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginStart="20dp" android:layout_marginEnd="20dp"
+    android:layout_marginTop="8dp" android:layout_marginBottom="8dp"
+    android:clickable="true" android:focusable="true" android:visibility="gone"
+    app:cardCornerRadius="24dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+    <code.name.monkey.retromusic.wrapped.WrappedArt
+        android:id="@+id/sleeve"
+        android:layout_width="match_parent" android:layout_height="match_parent"
+        android:importantForAccessibility="no" />
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:gravity="center_vertical"
+        android:minHeight="90dp" android:paddingStart="18dp" android:paddingEnd="90dp"
+        android:paddingTop="14dp" android:paddingBottom="14dp">
+        <TextView android:id="@+id/season"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:textColor="@android:color/white" android:textSize="20sp"
+            android:fontFamily="sans-serif-black" android:letterSpacing="-0.03" />
+        <TextView android:id="@+id/open"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textSize="14sp" android:fontFamily="sans-serif-medium"
+            android:textColor="@android:color/white" android:text="@string/wrapped_open" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView android:id="@+id/wrappedPlay"
+        android:layout_width="48dp" android:layout_height="48dp"
+        android:layout_gravity="end|center_vertical" android:layout_marginEnd="18dp"
+        android:background="@drawable/wrapped_button" android:scaleType="center"
+        android:importantForAccessibility="no" app:srcCompat="@drawable/ic_play_arrow"
+        app:tint="@android:color/black" />
+</com.google.android.material.card.MaterialCardView>

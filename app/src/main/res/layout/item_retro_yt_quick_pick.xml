@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<code.name.monkey.retromusic.util.theme.GlassMaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="300dp" android:layout_height="wrap_content"
+    android:layout_marginEnd="12dp" android:layout_marginBottom="4dp"
+    android:clickable="true" android:focusable="true"
+    app:cardCornerRadius="16dp" app:cardElevation="0dp" app:strokeWidth="0dp"
+    app:cardBackgroundColor="@android:color/transparent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:minHeight="72dp" android:gravity="center_vertical" android:padding="8dp">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/artwork" android:layout_width="48dp" android:layout_height="48dp"
+            android:importantForAccessibility="no" android:scaleType="centerCrop"
+            app:shapeAppearanceOverlay="@style/StreamingArtworkShape" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="12dp" android:orientation="vertical">
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/title" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:maxLines="2" android:ellipsize="end" android:importantForAccessibility="no"
+                android:textAppearance="@style/TextViewSubtitle1" />
+            <com.google.android.material.textview.MaterialTextView
+                android:id="@+id/subtitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:maxLines="1" android:ellipsize="end"
+                android:importantForAccessibility="no" android:textAppearance="@style/TextViewBody2"
+                android:textColor="?android:attr/textColorSecondary" />
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/more" style="@style/StreamingControl"
+            android:layout_width="48dp" android:layout_height="48dp"
+            android:contentDescription="@string/streaming_track_actions" app:icon="@drawable/ic_more_vert" />
+    </LinearLayout>
+</code.name.monkey.retromusic.util.theme.GlassMaterialCardView>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_recent_short">Recently added</string>
+    <string name="home_top_short">Most played</string>
+    <string name="glass_color_title">Glass tint</string>
+    <string name="glass_appearance_title">Color and transparency</string>
+    <string name="glass_appearance_summary">%1$s · %2$d%% transparency</string>
+    <string name="glass_transparency">Transparency</string>
+    <string name="glass_transparency_value">%1$d%%</string>
+    <string name="glass_transparency_hint">Clearer glass, stronger prism</string>
+    <string name="glass_material_title" translatable="false">Liquid Glass</string>
+    <string name="glass_color_default">Default</string>
+    <string name="glass_color_custom">Custom tint</string>
+    <string name="glass_color_wheel">Color wheel</string>
+    <string name="glass_color_hex">Hex color</string>
+    <string name="glass_color_invalid">Use 6 hexadecimal digits</string>
+    <string name="glass_color_preview">Glass</string>
+    <string name="glass_color_apply">Apply</string>
+</resources>

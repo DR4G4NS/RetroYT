@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_lyrics_idle">Play a song to see its lyrics</string>
+    <string name="retro_yt_lyrics_loading">Finding lyrics…</string>
+    <string name="retro_yt_lyrics_unavailable">Lyrics aren’t available for this song yet</string>
+    <string name="retro_yt_lyrics_instrumental">Instrumental · No lyrics</string>
+    <string name="retro_yt_lyrics_network">Couldn’t load lyrics. Check your connection.</string>
+    <string name="retro_yt_lyrics_service">Lyrics are temporarily unavailable</string>
+    <string name="retro_yt_lyrics_retry">Try again</string>
+    <string name="retro_yt_lyrics_synced_source">Synced lyrics · LRCLIB · Tap a line to seek</string>
+    <string name="retro_yt_lyrics_plain_source">Lyrics · LRCLIB</string>
+    <string name="retro_yt_lyrics_accessibility">Lyrics: %1$s</string>
+</resources>

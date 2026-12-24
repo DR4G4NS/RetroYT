@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/streaming_jam"
+        android:icon="@drawable/ic_jam"
+        android:title="@string/jam_title"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/streaming_downloads"
+        android:icon="@drawable/ic_retro_yt_download"
+        android:title="@string/retro_yt_home_downloads"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/streaming_account"
+        android:icon="@drawable/ic_account"
+        android:title="@string/account_title"
+        app:showAsAction="ifRoom" />
+</menu>

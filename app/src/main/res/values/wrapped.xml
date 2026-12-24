@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="account_next_page">Next</string>
+    <string name="account_page_count">%1$d on this page</string>
+    <string name="wrapped_yt">RetroYT Wrapped</string>
+    <string name="wrapped_local">Local Wrapped</string>
+    <string name="wrapped_open">Play my year</string>
+    <string name="wrapped_play">Resume story</string>
+    <string name="wrapped_pause">Pause story</string>
+    <string name="wrapped_next">Next card</string>
+    <string name="wrapped_back">Previous card</string>
+    <string name="wrapped_again">Replay</string>
+    <string name="wrapped_close">Close Wrapped</string>
+    <string name="wrapped_share">Share card</string>
+    <string name="wrapped_share_error">Couldn’t prepare the card. Try again.</string>
+    <string name="wrapped_loading">Gathering your music…</string>
+    <string name="wrapped_empty">Your year starts with one song</string>
+    <string name="wrapped_empty_yt">Play a track in RetroYT and come back for your story.</string>
+    <string name="wrapped_empty_local">Play music on this device with history enabled to start your story.</string>
+    <string name="wrapped_failed">Couldn’t read your history</string>
+    <string name="wrapped_intro">Your year in sound</string>
+    <string name="wrapped_partial">Includes older history with only the last play per song.</string>
+    <string name="wrapped_intro_hint">Tap the sides or swipe to explore.</string>
+    <string name="wrapped_count">Total plays</string>
+    <string name="wrapped_songs">Unique tracks</string>
+    <string name="wrapped_artists">Artists</string>
+    <string name="wrapped_artist">Your top artist</string>
+    <string name="wrapped_song">Your top track</string>
+    <string name="wrapped_pace">Your biggest month</string>
+    <string name="wrapped_run">Longest streak · %1$s</string>
+    <string name="wrapped_year">%1$d</string>
+    <string name="wrapped_days">Days with music</string>
+    <string name="wrapped_hits">Your top tracks</string>
+    <string name="wrapped_people">Your top artists</string>
+    <string name="wrapped_summary">Your year on a card</string>
+    <string name="wrapped_summary_counts">%1$s   /   %2$s   /   %3$s</string>
+    <string name="wrapped_position">%1$s · %2$d of %3$d</string>
+    <string name="wrapped_month_plays">%1$s · %2$s</string>
+    <string name="wrapped_in_year">%1$s  /  %2$d</string>
+    <string name="wrapped_ranking">%1$d. %2$s, %3$s</string>
+    <string name="wrapped_tied">Tied by plays, ordered by most recent listen.</string>
+    <string name="account_playlist_read_error">This playlist returned an unexpected response. Try again.</string>
+    <string name="account_playlist_empty">No playable tracks in this playlist</string>
+    <string name="jam_start_title">Listen together</string>
+    <string name="jam_invitation_hide">Hide invitation</string>
+    <string name="jam_invitation_paste">Paste invitation</string>
+    <string name="jam_host_open">Open to guests</string>
+    <string name="jam_host_closed">Invites paused</string>
+    <string name="jam_queue_time">%1$s · %2$s</string>
+    <plurals name="wrapped_plays">
+        <item quantity="one">%s play</item>
+        <item quantity="other">%s plays</item>
+    </plurals>
+    <plurals name="wrapped_streak">
+        <item quantity="one">%s day in a row</item>
+        <item quantity="other">%s days in a row</item>
+    </plurals>
+    <plurals name="wrapped_track_count">
+        <item quantity="one">%s track</item>
+        <item quantity="other">%s tracks</item>
+    </plurals>
+    <plurals name="wrapped_day_count">
+        <item quantity="one">%s day</item>
+        <item quantity="other">%s days</item>
+    </plurals>
+</resources>

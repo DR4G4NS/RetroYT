@@ -1,0 +1,452 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface">
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/retroYtToolbarEnd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        app:layout_constraintGuide_percent="0.45" />
+    <code.name.monkey.retromusic.util.theme.GlassToolbar
+        android:id="@+id/toolbar"
+        style="@style/Toolbar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:title="@string/retro_yt_title"
+        app:titleTextAppearance="@style/RetroYtToolbarTitle"
+        app:navigationIcon="@drawable/ic_arrow_back"
+        app:navigationContentDescription="@string/abc_action_bar_up_description"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/retroYtToolbarEnd"
+        app:layout_constraintTop_toTopOf="parent"
+        android:minHeight="56dp"
+        app:contentInsetStartWithNavigation="0dp" />
+    <code.name.monkey.retromusic.util.theme.GlassTabLayout
+        android:id="@+id/sections"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:minHeight="56dp"
+        android:background="?attr/colorSurface"
+        app:tabTextAppearance="@style/RetroYtTabTitle"
+        app:tabMode="fixed"
+        app:tabGravity="fill"
+        app:layout_constraintStart_toStartOf="@id/retroYtToolbarEnd"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/headerBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="toolbar,sections" />
+    <LinearLayout
+        android:id="@+id/discoveryHeader"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingTop="0dp"
+        android:paddingBottom="8dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:gravity="center_vertical"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/headerBottom">
+        <code.name.monkey.retromusic.util.theme.GlassSearchInputLayout
+            android:id="@+id/searchInput"
+            style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:minHeight="56dp"
+            android:hint="@string/streaming_search_hint"
+            app:boxCornerRadiusBottomEnd="24dp"
+            app:boxCornerRadiusBottomStart="24dp"
+            app:boxCornerRadiusTopEnd="24dp"
+            app:boxCornerRadiusTopStart="24dp"
+            app:endIconMode="clear_text"
+            app:startIconDrawable="@drawable/ic_search"
+            android:layout_weight="1"
+            app:hintEnabled="false">
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/searchQuery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:imeOptions="actionSearch"
+                android:inputType="text"
+                android:maxLength="200"
+                android:maxLines="1"
+                android:minHeight="48dp"
+                android:hint="@string/streaming_search_hint"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp" />
+        </code.name.monkey.retromusic.util.theme.GlassSearchInputLayout>
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/videoFilter"
+            style="@style/Widget.Material3.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:visibility="gone"
+            android:text="@string/retro_yt_filter_videos"
+            app:ensureMinTouchTargetSize="true" />
+        <HorizontalScrollView
+            android:id="@+id/libraryFilters"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:scrollbars="none"
+            android:visibility="gone"
+            android:layout_weight="1">
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/collections"
+                app:chipSpacingHorizontal="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:singleLine="true"
+                app:singleSelection="true"
+                app:selectionRequired="true">
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/recent"
+                    style="@style/RetroLibraryFilter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:checked="true"
+                    android:text="@string/streaming_recent"
+                    app:ensureMinTouchTargetSize="true" />
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/favorites"
+                    style="@style/RetroLibraryFilter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="@string/streaming_favorites"
+                    app:ensureMinTouchTargetSize="true" />
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/playlists"
+                    style="@style/RetroLibraryFilter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="@string/streaming_playlists"
+                    app:ensureMinTouchTargetSize="true" />
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/accountCollection"
+                    style="@style/RetroLibraryFilter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="@string/retro_yt_home_account"
+                    app:ensureMinTouchTargetSize="true" />
+            </com.google.android.material.chip.ChipGroup>
+        </HorizontalScrollView>
+        <LinearLayout
+            android:id="@+id/resultsHeader"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:visibility="gone">
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/albumArtwork"
+                android:layout_width="56dp" android:layout_height="56dp"
+                android:layout_marginEnd="12dp" android:importantForAccessibility="no"
+                android:scaleType="centerCrop" android:visibility="gone"
+                app:shapeAppearanceOverlay="@style/StreamingArtworkShape" />
+            <LinearLayout
+                android:id="@+id/resultsText"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:visibility="gone">
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/resultsTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:ellipsize="end"
+                    android:maxLines="2"
+                    android:textAppearance="@style/RetroYtSectionTitle" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/resultsSummary"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textAppearance="@style/TextViewBody2"
+                    android:textColor="?android:attr/textColorSecondary" />
+            </LinearLayout>
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/collectionAction"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:minHeight="48dp"
+                android:contentDescription="@string/streaming_collection_actions"
+                android:visibility="gone"
+                app:icon="@drawable/ic_more_vert"
+                android:maxWidth="136dp"
+                android:maxLines="2"
+                android:ellipsize="end" />
+        </LinearLayout>
+    </LinearLayout>
+    <androidx.constraintlayout.widget.Barrier
+        android:id="@+id/retroYtHeaderBottom"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:barrierDirection="bottom"
+        app:constraint_referenced_ids="sections,discoveryHeader" />
+    <LinearLayout android:id="@+id/albumActions"
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="20dp" android:paddingEnd="20dp"
+        android:paddingBottom="4dp" android:visibility="gone"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/retroYtHeaderBottom">
+        <com.google.android.material.button.MaterialButton android:id="@+id/albumPlayAll"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:minHeight="48dp" android:text="@string/retro_yt_album_play"
+            app:icon="@drawable/ic_play_arrow" />
+        <com.google.android.material.button.MaterialButton android:id="@+id/albumSave"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" android:minHeight="48dp"
+            android:text="@string/retro_yt_album_save" app:icon="@drawable/ic_library_add" />
+        <com.google.android.material.textview.MaterialTextView
+            android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:layout_marginStart="16dp"
+            android:text="@string/retro_yt_album_selected_track"
+            android:textAppearance="@style/TextViewBody2" android:textColor="?android:attr/textColorSecondary" />
+    </LinearLayout>
+    <FrameLayout
+        android:id="@+id/resultsContainer"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintWidth_max="840dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/albumActions"
+        app:layout_constraintBottom_toTopOf="@id/pageFooter">
+        <include
+            android:id="@+id/homeScreen"
+            layout="@layout/include_retro_yt_home"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" />
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/results"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clipToPadding="false"
+            android:paddingBottom="24dp"
+            tools:listitem="@layout/item_streaming_track" />
+        <ScrollView
+            android:id="@+id/stateContainer"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+            <LinearLayout
+                android:id="@+id/stateContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="20dp"
+                android:paddingEnd="20dp"
+                android:paddingTop="12dp"
+                android:paddingBottom="12dp">
+                <androidx.appcompat.widget.AppCompatImageView
+                    android:id="@+id/stateIcon"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginBottom="16dp"
+                    android:importantForAccessibility="no"
+                    app:srcCompat="@drawable/ic_library_music"
+                    app:tint="?attr/colorOnSurfaceVariant" />
+                <com.google.android.material.progressindicator.CircularProgressIndicator
+                    android:id="@+id/loading"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginBottom="16dp"
+                    android:indeterminate="true"
+                    android:visibility="gone" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/stateTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityLiveRegion="polite"
+                    android:text="@string/streaming_headline"
+                    android:textAppearance="@style/TextViewHeadline5" />
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/stateMessage"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/streaming_idle_message"
+                    android:textAppearance="@style/TextViewBody1"
+                    android:textColor="?android:attr/textColorSecondary" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/retrySearch"
+                    style="@style/Widget.Material3.Button"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:minHeight="48dp"
+                    android:text="@string/streaming_retry"
+                    android:textColor="?attr/colorOnPrimary"
+                    app:cornerRadius="24dp"
+                    android:visibility="gone" />
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/stateAction"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:minHeight="48dp"
+                    android:text="@string/streaming_browse_music"
+                    app:icon="@drawable/ic_search"
+                    app:cornerRadius="24dp"
+                    android:visibility="gone" />
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/moods"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    app:chipSpacingHorizontal="8dp">
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/focus"
+                        style="@style/Widget.Material3.Chip.Assist"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:minHeight="48dp"
+                        android:text="@string/streaming_focus"
+                        app:ensureMinTouchTargetSize="true" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/relax"
+                        style="@style/Widget.Material3.Chip.Assist"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:minHeight="48dp"
+                        android:text="@string/streaming_relax"
+                        app:ensureMinTouchTargetSize="true" />
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/energy"
+                        style="@style/Widget.Material3.Chip.Assist"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:minHeight="48dp"
+                        android:text="@string/streaming_energy"
+                        app:ensureMinTouchTargetSize="true" />
+                </com.google.android.material.chip.ChipGroup>
+                <com.google.android.material.textview.MaterialTextView
+                    android:id="@+id/historyLabel"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp"
+                    android:text="@string/streaming_recent_searches"
+                    android:textAppearance="@style/TextViewHeadline6"
+                    android:visibility="gone" />
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/searchHistory"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:chipSpacingHorizontal="8dp"
+                    android:visibility="gone" />
+                <LinearLayout
+                    android:id="@+id/recentHeader"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:visibility="gone">
+                    <com.google.android.material.textview.MaterialTextView
+                        android:id="@+id/continueTitle"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="@string/streaming_listen_again"
+                        android:textAppearance="@style/TextViewHeadline6" />
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/recentAll"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="8dp"
+                        android:minHeight="48dp"
+                        android:text="@string/streaming_view_all" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/discoveryRecent"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="-16dp"
+                    android:layout_marginEnd="-8dp"
+                    android:nestedScrollingEnabled="false"
+                    android:visibility="gone"
+                    tools:listitem="@layout/item_streaming_track" />
+            </LinearLayout>
+        </ScrollView>
+    </FrameLayout>
+    <LinearLayout
+        android:id="@+id/pageFooter"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingEnd="20dp"
+        android:visibility="gone"
+        app:layout_constraintWidth_max="840dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/pageLoading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:indeterminate="true"
+            android:visibility="gone" />
+        <com.google.android.material.textview.MaterialTextView
+            android:id="@+id/pageError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/retro_yt_home_page_error"
+            android:textAppearance="@style/TextViewBody2"
+            android:accessibilityLiveRegion="polite"
+            android:visibility="gone" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/pagePrevious"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:minHeight="48dp"
+                android:text="@string/retro_yt_home_previous_page"
+                android:visibility="gone" />
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/pageMore"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:minHeight="48dp"
+                android:text="@string/retro_yt_home_more" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

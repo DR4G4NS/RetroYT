@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_saved_on_device">Guardada en este dispositivo</string>
+    <string name="retro_yt_removed_on_device">Quitada de favoritos en este dispositivo</string>
+    <string name="retro_yt_play_again">Reproducir de nuevo</string>
+    <string name="retro_yt_video_play_now">Reproducir video ahora · conservar cola</string>
+    <string name="retro_yt_filter_videos">Videos</string>
+    <string name="retro_yt_source_summary">Consulta el código, las mejoras y las contribuciones a RetroYT</string>
+    <string name="retro_yt_releases_summary">Descarga la versión más reciente y consulta sus novedades</string>
+    <string name="retro_yt_source_title">Código fuente</string>
+    <string name="retro_yt_releases_title">Actualizaciones y descargas</string>
+    <string name="retro_yt_help_title">Guía de RetroYT</string>
+    <string name="retro_yt_help_summary">Instalación, funciones y preguntas frecuentes</string>
+    <string name="retro_yt_report_summary">Reporta un problema o sugiere una mejora para RetroYT</string>
+</resources>

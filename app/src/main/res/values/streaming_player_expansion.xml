@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="retro_yt_player_video">Video</string>
+    <string name="retro_yt_player_download">Download audio or video</string>
+    <string name="retro_yt_player_downloads">Downloads and local videos</string>
+    <string name="retro_yt_like_waiting">Like saved · waiting to sync with YouTube</string>
+    <string name="retro_yt_unlike_waiting">Like removed · waiting to sync with YouTube</string>
+    <string name="retro_yt_like_retry">Retry YouTube sync</string>
+    <string name="retro_yt_video_unavailable">Video is unavailable. Audio playback continues.</string>
+</resources>

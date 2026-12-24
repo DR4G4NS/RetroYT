@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="streaming_downloads_load_failed">No se pudieron cargar las descargas. Toca Actualizar para volver a intentarlo.</string>
+    <string name="streaming_local_videos_load_failed">No se pudieron cargar los videos locales. Toca Actualizar para volver a intentarlo.</string>
+    <string name="streaming_download_item_action">%1$s: %2$s</string>
+</resources>
